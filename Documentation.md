@@ -1,11 +1,11 @@
 ## Contents
-* [Routines](https://github.com/TheLX5/DynamicSpritesetSystem/wiki/API-Documentation#Routines)
+* [Routines](#Routines)
   * [find_and_queue_gfx](#find_and_queue_gfx)
     * [Input](#find_and_queue_gfx-input)
     * [Output](#find_and_queue_gfx-output)
     * [Other info](#find_and_queue_gfx-other)
     * [Example of usage](#find_and_queue_gfx-example)
-* [RAM](https://github.com/TheLX5/DynamicSpritesetSystem/wiki/API-Documentation#RAM)
+* [RAM](#RAM)
   * [!dss_map](#dss_map)
   * [!dss_list](#dss_list)
   * [!dss_list_timer](#dss_list_timer)
