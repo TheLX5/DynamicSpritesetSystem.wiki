@@ -26,7 +26,7 @@
   * [!dss_custom_sprite_copy](#dss_custom_sprite_copy)
   * [!dss_extended_sprite_copy](#dss_extended_sprite_copy)
   * [!dss_cluster_sprite_copy](#dss_cluster_sprite_copy)
-* [Code examples](#examples)
+* [Code examples](#code-examples)
   * [Using `!dss_tile_buffer`](#using-dss_tile_buffer)
   * [Handling 8x8 tiles](#handling-8x8-tiles)
   * [Loading multiple ExGFX](#loading-multiple-exgfx)
