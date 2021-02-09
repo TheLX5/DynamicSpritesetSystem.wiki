@@ -5,6 +5,16 @@
     * [Output](#find_and_queue_gfx-output)
     * [Other info](#find_and_queue_gfx-other)
     * [Example of usage](#find_and_queue_gfx-example)
+  * [dynamic_spriteset_queue](#dynamic_spriteset_queue)
+    * [Input](#dynamic_spriteset_queue-input)
+    * [Output](#dynamic_spriteset_queue-output)
+    * [Other info](#dynamic_spriteset_queue-other)
+    * [Example of usage](#dynamic_spriteset_queue-example)
+  * [dynamic_spriteset_init](#dynamic_spriteset_init)
+    * [Input](#dynamic_spriteset_init-input)
+    * [Output](#dynamic_spriteset_init-output)
+    * [Other info](#dynamic_spriteset_init-other)
+    * [Example of usage](#dynamic_spriteset_init-example)
 * [RAM](#RAM)
   * [!dss_map](#dss_map)
   * [!dss_list](#dss_list)
@@ -39,6 +49,8 @@
 
 ### find_and_queue_gfx
 This routine handles finding the tile number data of a given ExGFX ID OR queueing a ExGFX file to be uploaded to VRAM during the next frames.
+
+For usage in custom sprites, use `%FindAndQueueGFX()` instead of `find_and_queue_gfx`.
 
 **Input**<a id="find_and_queue_gfx-input"/>
 | Item | Size | Description |
@@ -80,6 +92,66 @@ graphics_routine:
    ; continue your graphics routine here
    ; !dss_tile_buffer will contain the tile numbers for the loaded ExGFX
    rts
+~~~
+
+### dynamic_spriteset_queue
+This routine handles uploading graphics to VRAM in small chunks to avoid overextending the V-Blank period. You can **only** call this routine within UberASM and should **only** be called under a `nmi` label.
+
+When a 16x16 tile gets uploaded, its corresponding VRAM value is set to zero, this is how the VRAM queue routine detects if there are any GFX pending to be uploaded. Also the queue index is increased by 4 for each uploaded tile.
+
+**Input**<a id="dynamic_spriteset_queue-input"/>
+
+N/A
+
+**Output**<a id="dynamic_spriteset_queue-output"/>
+
+N/A
+
+**Other info**<a id="dynamic_spriteset_queue-other"/>
+| Item | Description |
+|:-:|:--|
+| A | Should be 8-bit. |
+| X/Y | Should be 8-bit. |
+| DB | Not modified. |
+| DP | Modified with `$4300`, restored with `$3000`. |
+| $00-$0F | Not used. |
+
+**Example of usage**<a id="dynamic_spriteset_queue-example"/>
+
+As it was explained at the intro, this routine is meant to be used with UberASM under a `nmi` label. The included files already take care of this, so you really don't have to call this at any other point.
+
+~~~
+nmi:
+    jml dynamic_spriteset_queue    ; change it to JSL if you have more routines here
+~~~
+
+### dynamic_spriteset_init
+This routine takes care of initializing RAM used by the system to its required values.
+
+**Input**<a id="dynamic_spriteset_queue-input"/>
+
+N/A
+
+**Output**<a id="dynamic_spriteset_queue-output"/>
+
+N/A
+
+**Other info**<a id="dynamic_spriteset_queue-other"/>
+| Item | Description |
+|:-:|:--|
+| A | Returned as 8-bit. |
+| X/Y | Returned as 8-bit. |
+| DB | Modified with $40. Returns with $00. |
+| DP | Not modified. |
+| $00-$0F | Not used. |
+
+**Example of usage**<a id="dynamic_spriteset_init-example"/>
+
+As it was explained at the intro, this routine is meant to be used with UberASM under a `init` label. The included files already take care of this, so you really don't have to call this at any other point.
+
+~~~
+init:
+    jml dynamic_spriteset_init    ; change it to JSL if you have more routines here
 ~~~
 
 ***
