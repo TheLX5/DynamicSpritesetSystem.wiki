@@ -139,6 +139,32 @@ If you're drawing tiles with a loop you could opt for this other approach:
    plx                      ; get back your previous X
 ~~~
 
+### Simple GFX routine
+
+This is the most basic routine you can write with DSS, feel free to use it as a base or a way to study the structure required for your graphics routines.
+
+~~~
+graphics_routine:
+   lda #$59                 ; find or queue ExGFX D59
+   %FindAndQueueGFX()
+   bcs .gfx_loaded
+   rts                      ; don't draw gfx if ExGFX D59 isn't ready
+.gfx_loaded
+   %GetDrawInfo()
+   lda $00
+   sta $6300,y
+   lda $01
+   sta $6301,y
+   lda !dss_tile_buffer+$00 ; load the first tile in the buffer
+   sta $6302,y
+   lda #$15                 ; remember to use the second page!
+   sta $6303,y
+   lda #$00
+   ldy #$02
+   jsl $01B7B3
+   rts
+~~~
+
 ### Handling 8x8 tiles
 
 WIP
