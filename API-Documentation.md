@@ -4,7 +4,8 @@
 
 ## Routines
 
-#### find_and_queue_gfx
+### find_and_queue_gfx
+This routine handles finding the tile number data of a given ExGFX ID OR queueing 
 
 **Input**
 | Item | Size | Description |
@@ -32,8 +33,8 @@
 
 | Name | Size | Description |
 |:-:|:-:|:--|
-| !dss_map | 64 bytes | Map of used 16x16 tiles in SP3-SP4.<br>Each entry has an 8-bit ID, useful to quickly compare data. |
-| !dss_list | 32 bytes | List of IDs of the currently loaded GFX files. Each entry is 8-bits.<br>ID `$FF` is treated as an invalid GFX | 
+| <div id="dss_map"></div>!dss_map | 64 bytes | Map of used 16x16 tiles in SP3-SP4.<br>Each entry has an 8-bit ID, useful to quickly compare data. |
+| <div id="dss_list"></div>!dss_list | 32 bytes | List of IDs of the currently loaded GFX files. Each entry is 8-bits.<br>ID `$FF` is treated as an invalid GFX | 
 | !dss_list_timer | 32 bytes | Timer to mark as unused each GFX file.<br>Each GFX is marked as unused after 16 frames of being unused. This is customizable in a global basis. |
 | !dss_gfx_size | 32 bytes | Amount of tiles used by each loaded GFX. |
 | !dss_list_usage | 32 bytes | GFX usage map.<br>How many times each GFX was searched within a frame, if zero, the timer will start to tick down. |
