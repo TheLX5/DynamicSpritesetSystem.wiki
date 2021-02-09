@@ -110,7 +110,7 @@ graphics_routine:
 
 ***
 
-## Code examples {#examples}
+## Code examples
 
 This section includes several ways that you have to work with this system. More will be added later.
 
