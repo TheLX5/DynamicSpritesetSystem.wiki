@@ -4,6 +4,7 @@
     * [Input](#find_and_queue_gfx-input)
     * [Output](#find_and_queue_gfx-output)
     * [Other info](#find_and_queue_gfx-other)
+    * [Example of usage](#find_and_queue_gfx-example)
 * [RAM](https://github.com/TheLX5/DynamicSpritesetSystem/wiki/API-Documentation#RAM)
   * [!dss_map](#dss_map)
   * [!dss_list](#dss_list)
@@ -31,7 +32,7 @@
 ## Routines
 
 ### find_and_queue_gfx
-This routine handles finding the tile number data of a given ExGFX ID OR queueing 
+This routine handles finding the tile number data of a given ExGFX ID OR queueing a ExGFX file to be uploaded to VRAM during the next frames.
 
 **Input**<a id="find_and_queue_gfx-input"/>
 | Item | Size | Description |
@@ -54,6 +55,24 @@ This routine handles finding the tile number data of a given ExGFX ID OR queuein
 | DP | Unchanged. |
 | $00-$0F | Will contain garbage. |
 | $313A-$313F | Will contain garbage. |
+
+**Example of usage**
+When using this routine you'd most likely want to call it at the **very start** of your graphics routine, as it corrupts everything GetDrawInfo sets for you in $00 and $01, or you could preserve the data, your choice.
+
+~~~
+graphics_routine:
+   lda.b #<exgfx_id>       ; here goes the ExGFX you want to decompress in the range D00-DFE
+   %FindAndQueueGFX()
+   bcs .graphics_loaded
+.graphics_not_loaded
+   ; do whatever if the graphics haven't been loaded
+   ; usually you want to abort drawing the graphics
+   rts
+
+.graphics_loaded
+   ; continue your graphics routine here
+   rts
+~~~
 
 ***
 
