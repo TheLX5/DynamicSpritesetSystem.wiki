@@ -27,7 +27,7 @@
   * [!dss_extended_sprite_copy](#dss_extended_sprite_copy)
   * [!dss_cluster_sprite_copy](#dss_cluster_sprite_copy)
 * [Code examples](#examples)
-  * [Using `!dss_tile_buffer`](#examples-using_tile_buffer)
+  * [Using `!dss_tile_buffer`](#using_)
   * [Loading multiple ExGFX](#examples-multiple_exgfx)
   * [Handling 8x8 tiles](#examples-8x8_tiles)
   * [Limit amount of tiles modified by DSS](#examples-limit_tiles)
@@ -114,7 +114,7 @@ graphics_routine:
 
 This section includes several ways that you have to work with this system. More will be added later.
 
-### Using `!dss_tile_buffer` {#examples-using_tile_buffer}
+### Using `!dss_tile_buffer`
 
 This is basically what I like to call the "standard" way of interacting with a recently found ExGFX via `find_and_queue_gfx`. This is only valid for 16x16 tiles.
 
@@ -139,14 +139,14 @@ If you're drawing tiles with a loop you could opt for this other approach:
    plx                      ; get back your previous X
 ~~~
 
-### Handling 8x8 tiles {#examples-8x8_tiles}
+### Handling 8x8 tiles
 
 WIP
 
-### Loading multiple ExGFX {#examples-multiple_exgfx}
+### Loading multiple ExGFX 
 
 WIP
 
-### Limit amount of tiles modified by DSS {#examples-limit_tiles}
+### Limit amount of tiles modified by DSS
 
 WIP
