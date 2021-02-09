@@ -26,6 +26,11 @@
   * [!dss_custom_sprite_copy](#dss_custom_sprite_copy)
   * [!dss_extended_sprite_copy](#dss_extended_sprite_copy)
   * [!dss_cluster_sprite_copy](#dss_cluster_sprite_copy)
+* [Code examples](#examples)
+  * [Using `!dss_tile_buffer`](#examples-using_tile_buffer)
+  * [Loading multiple ExGFX](#examples-multiple_exgfx)
+  * [Handling 8x8 tiles](#examples-8x8_tiles)
+  * [Limit amount of tiles modified by DSS](#examples-limit_tiles)
 
 ***
 
@@ -57,11 +62,12 @@ This routine handles finding the tile number data of a given ExGFX ID OR queuein
 | $313A-$313F | Will contain garbage. |
 
 **Example of usage**
+
 When using this routine you'd most likely want to call it at the **very start** of your graphics routine, as it corrupts everything GetDrawInfo sets for you in $00 and $01, or you could preserve the data, your choice.
 
 ~~~
 graphics_routine:
-   lda.b #<exgfx_id>       ; here goes the ExGFX you want to decompress in the range D00-DFE
+   lda.b #<exgfx_id>       ; here goes the ExGFX ID you want to find
    %FindAndQueueGFX()
    bcs .graphics_loaded
 .graphics_not_loaded
@@ -71,6 +77,7 @@ graphics_routine:
 
 .graphics_loaded
    ; continue your graphics routine here
+   ; !dss_tile_buffer will contain the tile numbers for the loaded ExGFX
    rts
 ~~~
 
@@ -100,3 +107,46 @@ graphics_routine:
 | `!dss_custom_sprite_copy` | 22 bytes | <a id="dss_custom_sprite_copy"/>Copy of the custom sprite number table ($7FAB10). |
 | `!dss_extended_sprite_copy` | 10 bytes | <a id="dss_extended_sprite_copy"/>Copy of the extended sprite number table ($170B). |
 | `!dss_cluster_sprite_copy` | 20 bytes | <a id="dss_cluster_sprite_copy"/>Copy of the cluster sprite table ($1892). |
+
+***
+
+## Code examples {#examples}
+
+This section includes several ways that you have to work with this system. More will be added later.
+
+### Using `!dss_tile_buffer` {#examples-using_tile_buffer}
+
+This is basically what I like to call the "standard" way of interacting with a recently found ExGFX via `find_and_queue_gfx`. This is only valid for 16x16 tiles.
+
+If you want to use a single tile, you can use the following approach:
+
+~~~
+   lda !dss_tile_buffer+$00    ; this will draw the first tile from the ExGFX file
+   sta $6302,y
+   lda !dss_tile_buffer+$06    ; this will draw the seventh tile from the ExGFX file
+   sta $6306,y
+   lda !dss_tile_buffer+$0F    ; this will draw the fifteenth tile from the ExGFX file
+   sta $630A,y
+~~~
+
+If you're drawing tiles with a loop you could opt for this other approach:
+
+~~~
+   phx                      ; remember to preserve X if you're using it for other things!
+   lda tile_indices,x       ; use a table which holds the index for each tile you want from the buffer
+   tax                      ; transfer it to X, X is preferred because it supports long addressing
+   lda !dss_tile_buffer,x   ; load the tile data from !dss_tile_buffer
+   plx                      ; get back your previous X
+~~~
+
+### Handling 8x8 tiles {#examples-8x8_tiles}
+
+WIP
+
+### Loading multiple ExGFX {#examples-multiple_exgfx}
+
+WIP
+
+### Limit amount of tiles modified by DSS {#examples-limit_tiles}
+
+WIP
