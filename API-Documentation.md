@@ -7,19 +7,19 @@
 ### find_and_queue_gfx
 This routine handles finding the tile number data of a given ExGFX ID OR queueing 
 
-**Input**
+**Input**<a id="find_and_queue_gfx-input"/>
 | Item | Size | Description |
 |:-:|:-:|:--|
 | A | 8-bit | ExGFX ID in the range you want to use. By default it's `D00-DFF`.<br>If it's `$FF` it will be considered as NULL and the routine will end prematurely. |
 
-**Output**
+**Output**<a id="find_and_queue_gfx-output"/>
 | Item | Size | Description |
 |:-:|:-:|:--|
 | Carry | 1 bit | Flag to determine if the sprite has its graphics on VRAM. Useful to know if the sprite ready to be drawn on screen. <ul><li>**Set**: Sprite is ready.</li><li>**Clear**: Sprite is not ready. It just put its graphics into queue or something failed (not enough unused tiles, invalid tile length, null ID).</li></ul> |
 | `!dss_tile_buffer` | 1-20 bytes&nbsp; | This table will hold the tile numbers of the loaded ExGFX and is filled **from first to last index (0-19)**. <br>Do note that this table is **never cleared between calls**, as this allows the user rearrange the data to fit several ExGFXs tile data (see how Chucks were handled).|
 | $0D-$0F | 24 bit | Pointer to the tile number data in the `!dss_tile_buffer_complete` table. |
 
-**Other info**
+**Other info**<a id="find_and_queue_gfx-other"/>
 | Item | Description |
 |:-:|:--|
 | A | Will contain garbage. |
