@@ -27,10 +27,10 @@
   * [!dss_extended_sprite_copy](#dss_extended_sprite_copy)
   * [!dss_cluster_sprite_copy](#dss_cluster_sprite_copy)
 * [Code examples](#examples)
-  * [Using `!dss_tile_buffer`](#using_)
-  * [Loading multiple ExGFX](#examples-multiple_exgfx)
-  * [Handling 8x8 tiles](#examples-8x8_tiles)
-  * [Limit amount of tiles modified by DSS](#examples-limit_tiles)
+  * [Using `!dss_tile_buffer`](#using-dss_tile_buffer)
+  * [Handling 8x8 tiles](#handling-8x8-tiles)
+  * [Loading multiple ExGFX](#loading-multiple-exgfx)
+  * [Limit amount of tiles modified by DSS](#limit-amount-of-tiles-modified-by-dss)
 
 ***
 
