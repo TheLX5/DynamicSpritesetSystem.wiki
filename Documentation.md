@@ -61,7 +61,7 @@ This routine handles finding the tile number data of a given ExGFX ID OR queuein
 | $00-$0F | Will contain garbage. |
 | $313A-$313F | Will contain garbage. |
 
-**Example of usage**
+**Example of usage**<a id="find_and_queue_gfx-example"/>
 
 When using this routine you'd most likely want to call it at the **very start** of your graphics routine, as it corrupts everything GetDrawInfo sets for you in $00 and $01, or you could preserve the data, your choice.
 
