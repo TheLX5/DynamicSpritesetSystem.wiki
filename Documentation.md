@@ -26,6 +26,8 @@
   * [!dss_extended_sprite_copy](#dss_extended_sprite_copy)
   * [!dss_cluster_sprite_copy](#dss_cluster_sprite_copy)
 
+***
+
 ## Routines
 
 ### find_and_queue_gfx
@@ -52,6 +54,8 @@ This routine handles finding the tile number data of a given ExGFX ID OR queuein
 | DP | Unchanged. |
 | $00-$0F | Will contain garbage. |
 | $313A-$313F | Will contain garbage. |
+
+***
 
 ## RAM
 
