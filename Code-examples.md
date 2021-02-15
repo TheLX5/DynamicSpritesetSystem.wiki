@@ -1,5 +1,7 @@
 This section includes several ways that you can interact with this system. More will be added later.
 
+***
+
 ## Contents
 * [Using `!dss_tile_buffer`](#using-dss_tile_buffer)
 * [Simple GFX routine](#simple-gfx-routine)
