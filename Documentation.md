@@ -36,12 +36,6 @@
   * [!dss_custom_sprite_copy](#dss_custom_sprite_copy)
   * [!dss_extended_sprite_copy](#dss_extended_sprite_copy)
   * [!dss_cluster_sprite_copy](#dss_cluster_sprite_copy)
-* [Code examples](#code-examples)
-  * [Using `!dss_tile_buffer`](#using-dss_tile_buffer)
-  * [Simple GFX routine](#simple-gfx-routine)
-  * [Handling 8x8 tiles](#handling-8x8-tiles)
-  * [Loading multiple ExGFX](#loading-multiple-exgfx)
-  * [Limit amount of tiles modified by DSS](#limit-amount-of-tiles-modified-by-dss)
 
 ***
 
