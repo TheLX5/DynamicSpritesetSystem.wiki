@@ -6,3 +6,7 @@ This is a work in progress wiki, expect some changes in its sections later.
 
 Credits:
 * lx5
+* imamelia
+  * [Non-Dynamic Podoboo patch](https://www.smwcentral.net/?p=section&a=details&id=12452)
+* KevinM 
+  * [Better Ghost House Exit Sprite patch](https://www.smwcentral.net/?p=section&a=details&id=26200)
