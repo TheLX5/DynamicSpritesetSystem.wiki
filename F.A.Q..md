@@ -11,16 +11,19 @@
 ***
 
 **Why my sprites aren't appearing in the game?**<a id="invisible-sprites"/>
+
 You're probably running out of VRAM space in SP3 and SP4. Lower the amount of sprites you use in a single section of your level.
 
 This **isn't** magical, have better thought process when placing down sprites.
 
 **Sprites are showing glitched graphics!**<a id="glitched-sprites"/>
+
 You're probably running out of RAM buffers to decompress graphics. Lower the amount of sprites you use in the same Y coordinate/column.
 
 This **isn't** magical, have better thought process when placing down sprites.
 
 **My ROM is crashing when I apply this patch to my ROM!**<a id="apply-crash"/>
+
 Possible causes:
 1. Your ROM **isn't** using [SA-1 Pack v1.40+](https://github.com/VitorVilela7/SA1-Pack/releases/tag/v1.40)
 2. You tried to upgrade SA-1 when this patch was **already** applied. There's no guarantee it'll work fine.
@@ -28,18 +31,23 @@ Possible causes:
 4. There's a BW-RAM conflict. Go check your patches, I'm not a psychic to know what's on your ROM nor I care about what's in it.
 
 **How can I add more sprites to use this system?**<a id="more-sprites"/>
+
 Yes! You totally can. Read the [Graphics](https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics) section in this wiki.
 
 **Is this system compatible with custom sprites?**<a id="custom-sprites"/>
+
 Yes, it is. Read the [Graphics](https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics) section in this wiki to get started.
 
 **Is there any tool to convert existing custom sprites to DSS?**<a id="convert-sprites"/>
+
 No.
 
 **Can I use different skins/graphics alongside the existing ones?**<a id="skin-sprites"/>
+
 Unless you have plans to code this yourself, no. You can't use skins in sprites unless you want them to apply **globally**. There aren't any plans to support this feature at all from me (lx5).
 
 **Can you convert a sprite for me? :3**<a id="request-sprites"/>
+
 HAHAHAHAHA. No.
 
 ***
