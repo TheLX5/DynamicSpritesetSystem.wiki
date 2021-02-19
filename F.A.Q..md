@@ -14,13 +14,13 @@
 
 You're probably running out of VRAM space in SP3 and SP4. Lower the amount of sprites you use in a single section of your level.
 
-This **isn't** magical, have better thought process when placing down sprites.
+This system **isn't** magical, have better thought process when placing down sprites in your levels.
 
 **Sprites are showing glitched graphics!**<a id="glitched-sprites"/>
 
 You're probably running out of RAM buffers to decompress graphics. Lower the amount of sprites you use in the same Y coordinate/column.
 
-This **isn't** magical, have better thought process when placing down sprites.
+This system **isn't** magical, have better thought process when placing down sprites in your levels.
 
 **My ROM is crashing when I apply this patch to my ROM!**<a id="apply-crash"/>
 
