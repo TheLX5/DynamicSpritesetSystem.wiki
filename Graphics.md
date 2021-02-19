@@ -11,262 +11,262 @@ If a sprite has **N/A** in their ExGFX, Tiles and Buffer cost fields, it means t
 
 | Sprite | ExGFX ID | Tiles | Buffer cost |
 | :-- | :-: | :-: | :-: |
-| <a id="00"/>00 Green Koopa no shell | `D02` | `05` | `1` |
-| <a id="01"/>01 Red Koopa no shell | `D02` | `05` | `1` |
-| <a id="02"/>02 Blue Koopa no shell | `D03` | `04` | `1` |
-| <a id="03"/>03 Yellow Koopa no shell | `D02` | `05` | `1` |
-| <a id="04"/>04 Green Koopa | `D00` | `05` | `1` |
-| <a id="05"/>05 Red Koopa | `D00` | `05` | `1` |
-| <a id="06"/>06 Blue Koopa | `D00` | `05` | `1` |
-| <a id="07"/>07 Yellow Koopa | `D00` | `05` | `1` |
-| <a id="08"/>08 Green Koopa flying left | `D00` | `05` | `1` |
-| <a id="09"/>09 Green bouncing Koopa | `D00` | `05` | `1` |
-| <a id="0A"/>0A Red vertical flying Koopa | `D00` | `05` | `1` |
-| <a id="0B"/>0B Red horizontal flying Koopa | `D00` | `05` | `1` |
-| <a id="0C"/>0C Yellow Koopa with wings | `D00` | `05` | `1` |
-| <a id="0D"/>0D Bob-omb | `D0B` | `02` | `1` |
-| <a id="0E"/>0E Keyhole | `N/A` | `N/A` | `N/A` |
-| <a id="0F"/>0F Goomba | `D04` | `02` | `1` |
-| <a id="10"/>10 Bouncing Goomba with wings | `D04` | `02` | `1` |
-| <a id="11"/>11 Buzzy Beetle | `D13` | `05` | `1` |
-| <a id="12"/>12 Unused | `N/A` | `N/A` | `N/A` |
-| <a id="13"/>13 Spiny | `D08` | `03` | `1` |
-| <a id="14"/>14 Spiny falling | `D08` | `03` | `1` |
-| <a id="15"/>15 Fish, horizontal | `D07` | `04` | `1` |
-| <a id="16"/>16 Fish, vertical | `D07` | `04` | `1` |
-| <a id="17"/>17 Fish, created from generator | `D07` | `04` | `1` |
-| <a id="18"/>18 Surface jumping fish | `D07` | `04` | `1` |
-| <a id="19"/>19 Display text from level Message Box #1 | `N/A` | `N/A` | `N/A` |
-| <a id="1A"/>1A Classic Piranha Plant | `N/A` | `N/A` | `N/A` |
-| <a id="1B"/>1B Bouncing football in place | `D11` | `01` | `1` |
-| <a id="1C"/>1C Bullet Bill | `D12` | `04` | `1` |
-| <a id="1D"/>1D Hopping flame | `D14` | `03` | `1` |
-| <a id="1E"/>1E Lakitu | `D09` | `05` | `1` |
-| <a id="1F"/>1F Magikoopa | `D2C` | `05` | `1` |
-| <a id="20"/>20 Magikoopa's magic | `D2D` | `01` | `1` |
-| <a id="21"/>21 Moving coin | `N/A` | `N/A` | `N/A` |
-| <a id="22"/>22 Green vertical net Koopa | `D30` | `0A` | `1` |
-| <a id="23"/>23 Red vertical net Koopa | `D30` | `0A` | `1` |
-| <a id="24"/>24 Green horizontal net Koopa | `D30` | `0A` | `1` |
-| <a id="25"/>25 Red horizontal net Koopa | `D30` | `0A` | `1` |
-| <a id="26"/>26 Thwomp | `D2A` | `04` | `1` |
-| <a id="27"/>27 Thwimp | `D2B` | `01` | `1` |
-| <a id="28"/>28 Big Boo | `D3E` | `11` | `1` |
-| <a id="29"/>29 Koopa Kid | `N/A` | `N/A` | `N/A` |
-| <a id="2A"/>2A Upside down Piranha Plant | `N/A` | `N/A` | `N/A` |
-| <a id="2B"/>2B Sumo Brother's fire lightning | `D23` | `01` | `1` |
-| <a id="2C"/>2C Yoshi egg | `D67` | `03` | `1` |
-| <a id="2D"/>2D Baby green Yoshi | `N/A` | `N/A` | `N/A` |
-| <a id="2E"/>2E Spike Top | `D16` | `06` | `1` |
-| <a id="2F"/>2F Portable spring board | `D57` | `01` | `1` |
-| <a id="30"/>30 Dry Bones, throws bones | `D26` | `04` | `1` |
-| <a id="31"/>31 Bony Beetle | `D25` | `04` | `1` |
-| <a id="32"/>32 Dry Bones, stay on ledge | `D26` | `04` | `1` |
-| <a id="33"/>33 Fireball | `D6C` | `01` | `1` |
-| <a id="34"/>34 Boss fireball | `N/A` | `N/A` | `N/A` |
-| <a id="35"/>35 Green Yoshi | `N/A` | `N/A` | `N/A` |
-| <a id="36"/>36 Unused | `N/A` | `N/A` | `N/A` |
-| <a id="37"/>37 Boo | `D3C` | `06` | `1` |
-| <a id="38"/>38 Eerie | `D3B` | `02` | `1` |
-| <a id="39"/>39 Eerie, wave motion | `D3B` | `02` | `1` |
-| <a id="3A"/>3A Urchin, fixed | `D4F` | `05` | `1` |
-| <a id="3B"/>3B Urchin, wall detect | `D4F` | `05` | `1` |
-| <a id="3C"/>3C Urchin, wall follow | `D4F` | `05` | `1` |
-| <a id="3D"/>3D Rip Van Fish | `D4A` | `05` | `1` |
-| <a id="3E"/>3E POW | `N/A` | `N/A` | `N/A` |
-| <a id="3F"/>3F Para-Goomba | `D0E` | `02` | `1` |
-| <a id="40"/>40 Para-Bomb | `D0F` | `02` | `1` |
-| <a id="41"/>41 Dolphin, horizontal | `D4B` | `06` | `1` |
-| <a id="42"/>42 Dolphin2, horizontal | `D4B` | `06` | `1` |
-| <a id="43"/>43 Dolphin, vertical | `D4C` | `02` | `1` |
-| <a id="44"/>44 Torpedo Ted | `D4D` | `03` | `1` |
-| <a id="45"/>45 Directional coins | `N/A` | `N/A` | `N/A` |
-| <a id="46"/>46 Diggin' Chuck | `D43` | `07` | `1` |
-| <a id="47"/>47 Swimming/Jumping fish | `D07` | `04` | `1` |
-| <a id="48"/>48 Diggin' Chuck's rock | `D44` | `02` | `1` |
-| <a id="49"/>49 Growing/shrinking pipe end | `D15` | `02` | `1` |
-| <a id="4A"/>4A Goal Point Question Sphere | `D56` | `01` | `1` |
-| <a id="4B"/>4B Pipe dwelling Lakitu | `D09` | `05` | `1` |
-| <a id="4C"/>4C Exploding Block | `N/A` | `N/A` | `N/A` |
-| <a id="4D"/>4D Ground dwelling Monty Mole | `D21` | `05` | `1` |
-| <a id="4E"/>4E Ledge dwelling Monty Mole | `D21` | `05` | `1` |
-| <a id="4F"/>4F Jumping Piranha Plant | `D05` | `02` | `1` |
-| <a id="50"/>50 Jumping Piranha Plant, spit fire | `D05` | `02` | `1` |
-| <a id="51"/>51 Ninji | `D1B` | `02` | `1` |
-| <a id="52"/>52 Moving ledge hole in ghost house | `D6E` | `02` | `1` |
-| <a id="53"/>53 Throw block sprite | `N/A` | `N/A` | `N/A` |
-| <a id="54"/>54 Climbing net door | `D33` | `08` | `1` |
-| <a id="55"/>55 Checkerboard platform, horizontal | `D65` | `03` | `1` |
-| <a id="56"/>56 Flying rock platform, horizontal | `D53` | `03` | `1` |
-| <a id="57"/>57 Checkerboard platform, vertical | `D65` | `03` | `1` |
-| <a id="58"/>58 Flying rock platform, vertical | `D53` | `03` | `1` |
-| <a id="59"/>59 Turn block bridge, horizontal and vertical | `N/A` | `N/A` | `N/A` |
-| <a id="5A"/>5A Turn block bridge, horizontal | `N/A` | `N/A` | `N/A` |
-| <a id="5B"/>5B Brown platform floating in water | `D62` | `03` | `1` |
-| <a id="5C"/>5C Checkerboard platform that falls | `D65` | `03` | `1` |
-| <a id="5D"/>5D Orange platform floating in water | `D54` | `04` | `1` |
-| <a id="5E"/>5E Orange platform, goes on forever | `D54` | `04` | `1` |
-| <a id="5F"/>5F Brown platform on a chain | `D62` | `03` | `1` |
-| <a id="60"/>60 Flat green switch palace switch | `N/A` | `N/A` | `N/A` |
-| <a id="61"/>61 Floating skulls | `D19` | `02` | `1` |
-| <a id="62"/>62 Brown platform, line-guided | `D62` | `03` | `1` |
-| <a id="63"/>63 Checker/brown platform, line-guided | `N/A` | `N/A` | `N/A` |
-| <a id="64"/>64 Rope mechanism, line-guided | `D47` | `02` | `1` |
-| <a id="65"/>65 Chainsaw, line-guided | `D46` | `02` | `1` |
-| <a id="66"/>66 Upside down chainsaw, line-guided | `D46` | `02` | `1` |
-| <a id="67"/>67 Grinder, line-guided | `D34` | `02` | `1` |
-| <a id="68"/>68 Fuzz ball, line-guided | `D48` | `01` | `1` |
-| <a id="69"/>69 Unused | `N/A` | `N/A` | `N/A` |
-| <a id="6A"/>6A Coin game cloud | `D64` | `01` | `1` |
-| <a id="6B"/>6B Spring board, left wall | `N/A` | `N/A` | `N/A` |
-| <a id="6C"/>6C Spring board, right wall | `N/A` | `N/A` | `N/A` |
-| <a id="6D"/>6D Invisible solid block | `N/A` | `N/A` | `N/A` |
-| <a id="6E"/>6E Dino Rhino | `D5D` | `0D` | `1` |
-| <a id="6F"/>6F Dino Torch | `D5E` | `05` | `1` |
-| <a id="70"/>70 Pokey | `D1F` | `02` | `1` |
-| <a id="71"/>71 Super Koopa, red cape | `D51` | `07` | `1` |
-| <a id="72"/>72 Super Koopa, yellow cape | `D51` | `07` | `1` |
-| <a id="73"/>73 Super Koopa, feather | `D51` | `07` | `1` |
-| <a id="74"/>74 Mushroom | `DE0` | `01` | `1` |
-| <a id="75"/>75 Flower | `DE1` | `01` | `1` |
-| <a id="76"/>76 Star | `DE3` | `01` | `1` |
-| <a id="77"/>77 Feather | `DE2` | `01` | `1` |
-| <a id="78"/>78 1-Up | `DE0` | `01` | `1` |
-| <a id="79"/>79 Growing Vine | `D05` | `02` | `1` |
-| <a id="7A"/>7A Firework | `N/A` | `N/A` | `N/A` |
-| <a id="7B"/>7B Goal Point | `D72` | `01` | `1` |
-| <a id="7C"/>7C Princess Peach | `N/A` | `N/A` | `N/A` |
-| <a id="7D"/>7D Balloon | `DE4` | `01` | `1` |
-| <a id="7E"/>7E Flying Red coin | `D6F` | `01` | `1` |
-| <a id="7F"/>7F Flying yellow 1-Up | `DE0` | `01` | `1` |
-| <a id="80"/>80 Key | `N/A` | `N/A` | `N/A` |
-| <a id="81"/>81 Changing item from translucent block | `N/A` | `N/A` | `N/A` |
-| <a id="82"/>82 Bonus game sprite | `DFE` | `01` | `1` |
-| <a id="83"/>83 Left flying question block | `N/A` | `N/A` | `N/A` |
-| <a id="84"/>84 Flying question block | `N/A` | `N/A` | `N/A` |
-| <a id="85"/>85 Unused (Pretty sure) | `N/A` | `N/A` | `N/A` |
-| <a id="86"/>86 Wiggler | `D0D` | `04` | `1` |
-| <a id="87"/>87 Lakitu's cloud | `N/A` | `N/A` | `N/A` |
-| <a id="88"/>88 Unused (Winged cage sprite) | `N/A` | `N/A` | `N/A` |
-| <a id="89"/>89 Layer 3 smash | `N/A` | `N/A` | `N/A` |
-| <a id="8A"/>8A Bird from Yoshi's house | `N/A` | `N/A` | `N/A` |
-| <a id="8B"/>8B Puff of smoke from Yoshi's house | `N/A` | `N/A` | `N/A` |
-| <a id="8C"/>8C Fireplace smoke/exit from side screen | `N/A` | `N/A` | `N/A` |
-| <a id="8D"/>8D Ghost house exit sign and door | `N/A` | `N/A` | `N/A` |
-| <a id="8E"/>8E Invisible "Warp Hole" blocks | `N/A` | `N/A` | `N/A` |
-| <a id="8F"/>8F Scale platforms | `D52` | `01` | `1` |
-| <a id="90"/>90 Large green gas bubble | `D6D` | `08` | `1` |
-| <a id="91"/>91 Chargin' Chuck | `D41` | `0D` | `1` |
-| <a id="92"/>92 Splittin' Chuck | `D41` | `0D` | `1` |
-| <a id="93"/>93 Bouncin' Chuck | `D41` | `0D` | `1` |
-| <a id="94"/>94 Whistlin' Chuck | `D41` | `0D` | `1` |
-| <a id="95"/>95 Clapin' Chuck | `D41` | `0D` | `1` |
-| <a id="96"/>96 Unused (Chargin' Chuck clone) | `D41` | `0D` | `1` |
-| <a id="97"/>97 Puntin' Chuck | `D42` | `07` | `1` |
-| <a id="98"/>98 Pitchin' Chuck | `D42` | `07` | `1` |
-| <a id="99"/>99 Volcano Lotus | `D1E` | `03` | `1` |
-| <a id="9A"/>9A Sumo Brother | `D22` | `0B` | `1` |
-| <a id="9B"/>9B Hammer Brother | `D59` | `03` | `1` |
-| <a id="9C"/>9C Flying blocks for Hammer Brother | `N/A` | `N/A` | `N/A` |
-| <a id="9D"/>9D Bubble with sprite | `D0C` | `01` | `1` |
-| <a id="9E"/>9E Ball and Chain | `D2E` | `02` | `1` |
-| <a id="9F"/>9F Banzai Bill | `D1D` | `0C` | `1` |
-| <a id="A0"/>A0 Activates Bowser scene | `N/A` | `N/A` | `N/A` |
-| <a id="A1"/>A1 Bowser's bowling ball | `N/A` | `N/A` | `N/A` |
-| <a id="A2"/>A2 MechaKoopa | `D60` | `08` | `1` |
-| <a id="A3"/>A3 Grey platform on chain | `D62` | `03` | `1` |
-| <a id="A4"/>A4 Floating Spike ball | `D55` | `02` | `1` |
-| <a id="A5"/>A5 Fuzzball/Sparky, ground-guided | `D32` | `01` | `1` |
-| <a id="A6"/>A6 HotHead, ground-guided | `D31` | `03` | `1` |
-| <a id="A7"/>A7 Iggy's ball | `N/A` | `N/A` | `N/A` |
-| <a id="A8"/>A8 Blargg | `D18` | `08` | `1` |
-| <a id="A9"/>A9 Reznor | `D66` | `0A` | `1` |
-| <a id="AA"/>AA Fishbone | `D29` | `03` | `1` |
-| <a id="AB"/>AB Rex | `D20` | `06` | `1` |
-| <a id="AC"/>AC Wooden Spike, moving down and up | `D35` | `02` | `1` |
-| <a id="AD"/>AD Wooden Spike, moving up/down first | `D35` | `02` | `1` |
-| <a id="AE"/>AE Fishin' Boo | `D3F` | `05` | `1` |
-| <a id="AF"/>AF Boo Block | `D3D` | `02` | `1` |
-| <a id="B0"/>B0 Reflecting stream of Boo Buddies | `D3C` | `06` | `1` |
-| <a id="B1"/>B1 Creating/Eating block | `N/A` | `N/A` | `N/A` |
-| <a id="B2"/>B2 Falling Spike | `D3A` | `01` | `1` |
-| <a id="B3"/>B3 Bowser statue fireball | `D37` | `01` | `1` |
-| <a id="B4"/>B4 Grinder, non-line-guided | `D34` | `02` | `1` |
-| <a id="B5"/>B5 Sinking fireball used in boss battles | `N/A` | `N/A` | `N/A` |
-| <a id="B6"/>B6 Reflecting fireball | `D38` | `01` | `1` |
-| <a id="B7"/>B7 Carrot Top lift, upper right | `D5B` | `03` | `1` |
-| <a id="B8"/>B8 Carrot Top lift, upper left | `D5B` | `03` | `1` |
-| <a id="B9"/>B9 Info Box | `N/A` | `N/A` | `N/A` |
-| <a id="BA"/>BA Timed lift | `D5C` | `03` | `1` |
-| <a id="BB"/>BB Grey moving castle block | `D2F` | `04` | `1` |
-| <a id="BC"/>BC Bowser statue | `D36` | `04` | `1` |
-| <a id="BD"/>BD Sliding Koopa without a shell | `D03` | `04` | `1` |
-| <a id="BE"/>BE Swooper bat | `D17` | `03` | `1` |
-| <a id="BF"/>BF Mega Mole | `D1C` | `08` | `1` |
-| <a id="C0"/>C0 Grey platform on lava | `D53` | `03` | `1` |
-| <a id="C1"/>C1 Flying grey turnblocks | `N/A` | `N/A` | `N/A` |
-| <a id="C2"/>C2 Blurp fish | `D49` | `02` | `1` |
-| <a id="C3"/>C3 Porcu-Puffer fish | `D50` | `05` | `1` |
-| <a id="C4"/>C4 Grey platform that falls | `D62` | `03` | `1` |
-| <a id="C5"/>C5 Big Boo Boss | `D3E` | `11` | `1` |
-| <a id="C6"/>C6 Dark room with spot light | `D58` | `08` | `1` |
-| <a id="C7"/>C7 Invisible mushroom | `N/A` | `N/A` | `N/A` |
-| <a id="C8"/>C8 Light switch block for dark room | `N/A` | `N/A` | `N/A` |
-| <a id="C9"/>C9 Bullet Bill shooter | `D12` | `04` | `1` |
-| <a id="CA"/>CA Torpedo Launcher | `D4E` | `02` | `1` |
-| <a id="CB"/>CB Eerie, generator | `D3B` | `02` | `1` |
-| <a id="CC"/>CC Para-Goomba, generator | `D0F` | `02` | `1` |
-| <a id="CD"/>CD Para-Bomb, generator | `D0F` | `02` | `1` |
-| <a id="CE"/>CE Para-Bomb and Para-Goomba, generator | `D10` | `02` | `1` |
-| <a id="CF"/>CF Dolphin, left, generator | `D4B` | `06` | `1` |
-| <a id="D0"/>D0 Dolphin, right, generator | `D4B` | `06` | `1` |
-| <a id="D1"/>D1 Jumping fish, generator | `D07` | `04` | `1` |
-| <a id="D2"/>D2 Turn off generator 2 (sprite E5) | `N/A` | `N/A` | `N/A` |
-| <a id="D3"/>D3 Super Koopa, generator | `D51` | `07` | `1` |
-| <a id="D4"/>D4 Bubble with Goomba and Bob-omb, generator | `D0C` | `01` | `1` |
-| <a id="D5"/>D5 Bullet Bill, generator | `D12` | `04` | `1` |
-| <a id="D6"/>D6 Bullet Bill surrounded, generator | `D12` | `04` | `1` |
-| <a id="D7"/>D7 Bullet Bill diagonal, generator | `D12` | `04` | `1` |
-| <a id="D8"/>D8 Bowser statue fire breath, generator | `N/A` | `N/A` | `N/A` |
-| <a id="D9"/>D9 Turn off standard generators | `N/A` | `N/A` | `N/A` |
-| <a id="DA"/>DA Green Koopa shell | `D01` | `03` | `1` |
-| <a id="DB"/>DB Red Koopa shell | `D01` | `03` | `1` |
-| <a id="DC"/>DC Blue Koopa shell | `D01` | `03` | `1` |
-| <a id="DD"/>DD Yellow Koopa shell | `D01` | `03` | `1` |
-| <a id="DE"/>DE Group of 5 eeries, wave motion | `D3B` | `02` | `1` |
-| <a id="DF"/>DF Green bouncing Koopa shell | `D01` | `03` | `1` |
-| <a id="E0"/>E0 3 platforms on chains | `D62` | `03` | `1` |
-| <a id="E1"/>E1 Ghost ceiling | `D3C` | `06` | `1` |
-| <a id="E2"/>E2 Boo Buddies, counter clockwise | `D3C` | `06` | `1` |
-| <a id="E3"/>E3 Boo Buddies, clockwise | `D3C` | `06` | `1` |
-| <a id="E4"/>E4 Swooper bat ceiling | `D17` | `03` | `1` |
-| <a id="E5"/>E5 Reappearing ghost, generator 2 | `D3C` | `06` | `1` |
-| <a id="E6"/>E6 Candle flame background | `D39` | `02` | `1` |
-| <a id="E7"/>E7 Auto-Scroll, Unused? | `N/A` | `N/A` | `N/A` |
-| <a id="E8"/>E8 Auto-Scroll | `N/A` | `N/A` | `N/A` |
-| <a id="E9"/>E9 Layer 2 Smash | `N/A` | `N/A` | `N/A` |
-| <a id="EA"/>EA Layer 2 Scroll | `N/A` | `N/A` | `N/A` |
-| <a id="EB"/>EB Unused | `N/A` | `N/A` | `N/A` |
-| <a id="EC"/>EC Unused | `N/A` | `N/A` | `N/A` |
-| <a id="ED"/>ED Layer 2 Falls | `N/A` | `N/A` | `N/A` |
-| <a id="EE"/>EE Unused | `N/A` | `N/A` | `N/A` |
-| <a id="EF"/>EF Layer 2 Scroll | `N/A` | `N/A` | `N/A` |
-| <a id="F0"/>F0 Unused | `N/A` | `N/A` | `N/A` |
-| <a id="F1"/>F1 Unused | `N/A` | `N/A` | `N/A` |
-| <a id="F2"/>F2 Layer 2 On/Off Switch controlled | `N/A` | `N/A` | `N/A` |
-| <a id="F3"/>F3 Auto-Scroll level | `N/A` | `N/A` | `N/A` |
-| <a id="F4"/>F4 Fast BG scroll | `N/A` | `N/A` | `N/A` |
-| <a id="F5"/>F5 Layer 2 sink/rise | `N/A` | `N/A` | `N/A` |
-| <a id="F6"/>F6 Unused, fatal error | `N/A` | `N/A` | `N/A` |
-| <a id="F7"/>F7 Unused, fatal error | `N/A` | `N/A` | `N/A` |
-| <a id="F8"/>F8 Unused, fatal error | `N/A` | `N/A` | `N/A` |
-| <a id="F9"/>F9 Unused, fatal error | `N/A` | `N/A` | `N/A` |
-| <a id="FA"/>FA Unused, fatal error | `N/A` | `N/A` | `N/A` |
-| <a id="FB"/>FB Unused, fatal error | `N/A` | `N/A` | `N/A` |
-| <a id="FC"/>FC Unused, fatal error | `N/A` | `N/A` | `N/A` |
-| <a id="FD"/>FD Unused, fatal error | `N/A` | `N/A` | `N/A` |
-| <a id="FE"/>FE Unused, fatal error | `N/A` | `N/A` | `N/A` |
-| <a id="FF"/>FF Unused, fatal error | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#00" id="00">00</a> Green Koopa no shell | `D02` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#01" id="01">01</a> Red Koopa no shell | `D02` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#02" id="02">02</a> Blue Koopa no shell | `D03` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#03" id="03">03</a> Yellow Koopa no shell | `D02` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#04" id="04">04</a> Green Koopa | `D00` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#05" id="05">05</a> Red Koopa | `D00` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#06" id="06">06</a> Blue Koopa | `D00` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#07" id="07">07</a> Yellow Koopa | `D00` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#08" id="08">08</a> Green Koopa flying left | `D00` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#09" id="09">09</a> Green bouncing Koopa | `D00` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#0A" id="0A">0A</a> Red vertical flying Koopa | `D00` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#0B" id="0B">0B</a> Red horizontal flying Koopa | `D00` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#0C" id="0C">0C</a> Yellow Koopa with wings | `D00` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#0D" id="0D">0D</a> Bob-omb | `D0B` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#0E" id="0E">0E</a> Keyhole | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#0F" id="0F">0F</a> Goomba | `D04` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#10" id="10">10</a> Bouncing Goomba with wings | `D04` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#11" id="11">11</a> Buzzy Beetle | `D13` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#12" id="12">12</a> Unused | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#13" id="13">13</a> Spiny | `D08` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#14" id="14">14</a> Spiny falling | `D08` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#15" id="15">15</a> Fish, horizontal | `D07` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#16" id="16">16</a> Fish, vertical | `D07` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#17" id="17">17</a> Fish, created from generator | `D07` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#18" id="18">18</a> Surface jumping fish | `D07` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#19" id="19">19</a> Display text from level Message Box #1 | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1A" id="1A">1A</a> Classic Piranha Plant | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1B" id="1B">1B</a> Bouncing football in place | `D11` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1C" id="1C">1C</a> Bullet Bill | `D12` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1D" id="1D">1D</a> Hopping flame | `D14` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1E" id="1E">1E</a> Lakitu | `D09` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1F" id="1F">1F</a> Magikoopa | `D2C` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#20" id="20">20</a> Magikoopa's magic | `D2D` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#21" id="21">21</a> Moving coin | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#22" id="22">22</a> Green vertical net Koopa | `D30` | `0A` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#23" id="23">23</a> Red vertical net Koopa | `D30` | `0A` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#24" id="24">24</a> Green horizontal net Koopa | `D30` | `0A` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#25" id="25">25</a> Red horizontal net Koopa | `D30` | `0A` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#26" id="26">26</a> Thwomp | `D2A` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#27" id="27">27</a> Thwimp | `D2B` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#28" id="28">28</a> Big Boo | `D3E` | `11` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#29" id="29">29</a> Koopa Kid | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2A" id="2A">2A</a> Upside down Piranha Plant | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2B" id="2B">2B</a> Sumo Brother's fire lightning | `D23` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2C" id="2C">2C</a> Yoshi egg | `D67` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2D" id="2D">2D</a> Baby green Yoshi | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2E" id="2E">2E</a> Spike Top | `D16` | `06` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2F" id="2F">2F</a> Portable spring board | `D57` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#30" id="30">30</a> Dry Bones, throws bones | `D26` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#31" id="31">31</a> Bony Beetle | `D25` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#32" id="32">32</a> Dry Bones, stay on ledge | `D26` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#33" id="33">33</a> Fireball | `D6C` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#34" id="34">34</a> Boss fireball | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#35" id="35">35</a> Green Yoshi | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#36" id="36">36</a> Unused | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#37" id="37">37</a> Boo | `D3C` | `06` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#38" id="38">38</a> Eerie | `D3B` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#39" id="39">39</a> Eerie, wave motion | `D3B` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#3A" id="3A">3A</a> Urchin, fixed | `D4F` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#3B" id="3B">3B</a> Urchin, wall detect | `D4F` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#3C" id="3C">3C</a> Urchin, wall follow | `D4F` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#3D" id="3D">3D</a> Rip Van Fish | `D4A` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#3E" id="3E">3E</a> POW | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#3F" id="3F">3F</a> Para-Goomba | `D0E` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#40" id="40">40</a> Para-Bomb | `D0F` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#41" id="41">41</a> Dolphin, horizontal | `D4B` | `06` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#42" id="42">42</a> Dolphin2, horizontal | `D4B` | `06` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#43" id="43">43</a> Dolphin, vertical | `D4C` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#44" id="44">44</a> Torpedo Ted | `D4D` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#45" id="45">45</a> Directional coins | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#46" id="46">46</a> Diggin' Chuck | `D43` | `07` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#47" id="47">47</a> Swimming/Jumping fish | `D07` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#48" id="48">48</a> Diggin' Chuck's rock | `D44` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#49" id="49">49</a> Growing/shrinking pipe end | `D15` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#4A" id="4A">4A</a> Goal Point Question Sphere | `D56` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#4B" id="4B">4B</a> Pipe dwelling Lakitu | `D09` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#4C" id="4C">4C</a> Exploding Block | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#4D" id="4D">4D</a> Ground dwelling Monty Mole | `D21` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#4E" id="4E">4E</a> Ledge dwelling Monty Mole | `D21` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#4F" id="4F">4F</a> Jumping Piranha Plant | `D05` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#50" id="50">50</a> Jumping Piranha Plant, spit fire | `D05` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#51" id="51">51</a> Ninji | `D1B` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#52" id="52">52</a> Moving ledge hole in ghost house | `D6E` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#53" id="53">53</a> Throw block sprite | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#54" id="54">54</a> Climbing net door | `D33` | `08` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#55" id="55">55</a> Checkerboard platform, horizontal | `D65` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#56" id="56">56</a> Flying rock platform, horizontal | `D53` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#57" id="57">57</a> Checkerboard platform, vertical | `D65` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#58" id="58">58</a> Flying rock platform, vertical | `D53` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#59" id="59">59</a> Turn block bridge, horizontal and vertical | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#5A" id="5A">5A</a> Turn block bridge, horizontal | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#5B" id="5B">5B</a> Brown platform floating in water | `D62` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#5C" id="5C">5C</a> Checkerboard platform that falls | `D65` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#5D" id="5D">5D</a> Orange platform floating in water | `D54` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#5E" id="5E">5E</a> Orange platform, goes on forever | `D54` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#5F" id="5F">5F</a> Brown platform on a chain | `D62` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#60" id="60">60</a> Flat green switch palace switch | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#61" id="61">61</a> Floating skulls | `D19` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#62" id="62">62</a> Brown platform, line-guided | `D62` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#63" id="63">63</a> Checker/brown platform, line-guided | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#64" id="64">64</a> Rope mechanism, line-guided | `D47` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#65" id="65">65</a> Chainsaw, line-guided | `D46` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#66" id="66">66</a> Upside down chainsaw, line-guided | `D46` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#67" id="67">67</a> Grinder, line-guided | `D34` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#68" id="68">68</a> Fuzz ball, line-guided | `D48` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#69" id="69">69</a> Unused | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6A" id="6A">6A</a> Coin game cloud | `D64` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6B" id="6B">6B</a> Spring board, left wall | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6C" id="6C">6C</a> Spring board, right wall | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6D" id="6D">6D</a> Invisible solid block | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6E" id="6E">6E</a> Dino Rhino | `D5D` | `0D` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6F" id="6F">6F</a> Dino Torch | `D5E` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#70" id="70">70</a> Pokey | `D1F` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#71" id="71">71</a> Super Koopa, red cape | `D51` | `07` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#72" id="72">72</a> Super Koopa, yellow cape | `D51` | `07` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#73" id="73">73</a> Super Koopa, feather | `D51` | `07` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#74" id="74">74</a> Mushroom | `DE0` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#75" id="75">75</a> Flower | `DE1` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#76" id="76">76</a> Star | `DE3` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#77" id="77">77</a> Feather | `DE2` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#78" id="78">78</a> 1-Up | `DE0` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#79" id="79">79</a> Growing Vine | `D05` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#7A" id="7A">7A</a> Firework | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#7B" id="7B">7B</a> Goal Point | `D72` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#7C" id="7C">7C</a> Princess Peach | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#7D" id="7D">7D</a> Balloon | `DE4` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#7E" id="7E">7E</a> Flying Red coin | `D6F` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#7F" id="7F">7F</a> Flying yellow 1-Up | `DE0` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#80" id="80">80</a> Key | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#81" id="81">81</a> Changing item from translucent block | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#82" id="82">82</a> Bonus game sprite | `DFE` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#83" id="83">83</a> Left flying question block | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#84" id="84">84</a> Flying question block | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#85" id="85">85</a> Unused (Pretty sure) | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#86" id="86">86</a> Wiggler | `D0D` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#87" id="87">87</a> Lakitu's cloud | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#88" id="88">88</a> Unused (Winged cage sprite) | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#89" id="89">89</a> Layer 3 smash | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#8A" id="8A">8A</a> Bird from Yoshi's house | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#8B" id="8B">8B</a> Puff of smoke from Yoshi's house | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#8C" id="8C">8C</a> Fireplace smoke/exit from side screen | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#8D" id="8D">8D</a> Ghost house exit sign and door | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#8E" id="8E">8E</a> Invisible "Warp Hole" blocks | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#8F" id="8F">8F</a> Scale platforms | `D52` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#90" id="90">90</a> Large green gas bubble | `D6D` | `08` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#91" id="91">91</a> Chargin' Chuck | `D41` | `0D` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#92" id="92">92</a> Splittin' Chuck | `D41` | `0D` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#93" id="93">93</a> Bouncin' Chuck | `D41` | `0D` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#94" id="94">94</a> Whistlin' Chuck | `D41` | `0D` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#95" id="95">95</a> Clapin' Chuck | `D41` | `0D` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#96" id="96">96</a> Unused (Chargin' Chuck clone) | `D41` | `0D` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#97" id="97">97</a> Puntin' Chuck | `D42` | `07` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#98" id="98">98</a> Pitchin' Chuck | `D42` | `07` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#99" id="99">99</a> Volcano Lotus | `D1E` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9A" id="9A">9A</a> Sumo Brother | `D22` | `0B` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9B" id="9B">9B</a> Hammer Brother | `D59` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9C" id="9C">9C</a> Flying blocks for Hammer Brother | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9D" id="9D">9D</a> Bubble with sprite | `D0C` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9E" id="9E">9E</a> Ball and Chain | `D2E` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9F" id="9F">9F</a> Banzai Bill | `D1D` | `0C` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A0" id="A0">A0</a> Activates Bowser scene | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A1" id="A1">A1</a> Bowser's bowling ball | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A2" id="A2">A2</a> MechaKoopa | `D60` | `08` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A3" id="A3">A3</a> Grey platform on chain | `D62` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A4" id="A4">A4</a> Floating Spike ball | `D55` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A5" id="A5">A5</a> Fuzzball/Sparky, ground-guided | `D32` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A6" id="A6">A6</a> HotHead, ground-guided | `D31` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A7" id="A7">A7</a> Iggy's ball | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A8" id="A8">A8</a> Blargg | `D18` | `08` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A9" id="A9">A9</a> Reznor | `D66` | `0A` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#AA" id="AA">AA</a> Fishbone | `D29` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#AB" id="AB">AB</a> Rex | `D20` | `06` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#AC" id="AC">AC</a> Wooden Spike, moving down and up | `D35` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#AD" id="AD">AD</a> Wooden Spike, moving up/down first | `D35` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#AE" id="AE">AE</a> Fishin' Boo | `D3F` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#AF" id="AF">AF</a> Boo Block | `D3D` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B0" id="B0">B0</a> Reflecting stream of Boo Buddies | `D3C` | `06` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B1" id="B1">B1</a> Creating/Eating block | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B2" id="B2">B2</a> Falling Spike | `D3A` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B3" id="B3">B3</a> Bowser statue fireball | `D37` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B4" id="B4">B4</a> Grinder, non-line-guided | `D34` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B5" id="B5">B5</a> Sinking fireball used in boss battles | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B6" id="B6">B6</a> Reflecting fireball | `D38` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B7" id="B7">B7</a> Carrot Top lift, upper right | `D5B` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B8" id="B8">B8</a> Carrot Top lift, upper left | `D5B` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B9" id="B9">B9</a> Info Box | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#BA" id="BA">BA</a> Timed lift | `D5C` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#BB" id="BB">BB</a> Grey moving castle block | `D2F` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#BC" id="BC">BC</a> Bowser statue | `D36` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#BD" id="BD">BD</a> Sliding Koopa without a shell | `D03` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#BE" id="BE">BE</a> Swooper bat | `D17` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#BF" id="BF">BF</a> Mega Mole | `D1C` | `08` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C0" id="C0">C0</a> Grey platform on lava | `D53` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C1" id="C1">C1</a> Flying grey turnblocks | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C2" id="C2">C2</a> Blurp fish | `D49` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C3" id="C3">C3</a> Porcu-Puffer fish | `D50` | `05` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C4" id="C4">C4</a> Grey platform that falls | `D62` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C5" id="C5">C5</a> Big Boo Boss | `D3E` | `11` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C6" id="C6">C6</a> Dark room with spot light | `D58` | `08` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C7" id="C7">C7</a> Invisible mushroom | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C8" id="C8">C8</a> Light switch block for dark room | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C9" id="C9">C9</a> Bullet Bill shooter | `D12` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#CA" id="CA">CA</a> Torpedo Launcher | `D4E` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#CB" id="CB">CB</a> Eerie, generator | `D3B` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#CC" id="CC">CC</a> Para-Goomba, generator | `D0F` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#CD" id="CD">CD</a> Para-Bomb, generator | `D0F` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#CE" id="CE">CE</a> Para-Bomb and Para-Goomba, generator | `D10` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#CF" id="CF">CF</a> Dolphin, left, generator | `D4B` | `06` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#D0" id="D0">D0</a> Dolphin, right, generator | `D4B` | `06` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#D1" id="D1">D1</a> Jumping fish, generator | `D07` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#D2" id="D2">D2</a> Turn off generator 2 (sprite E5) | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#D3" id="D3">D3</a> Super Koopa, generator | `D51` | `07` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#D4" id="D4">D4</a> Bubble with Goomba and Bob-omb, generator | `D0C` | `01` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#D5" id="D5">D5</a> Bullet Bill, generator | `D12` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#D6" id="D6">D6</a> Bullet Bill surrounded, generator | `D12` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#D7" id="D7">D7</a> Bullet Bill diagonal, generator | `D12` | `04` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#D8" id="D8">D8</a> Bowser statue fire breath, generator | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#D9" id="D9">D9</a> Turn off standard generators | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#DA" id="DA">DA</a> Green Koopa shell | `D01` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#DB" id="DB">DB</a> Red Koopa shell | `D01` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#DC" id="DC">DC</a> Blue Koopa shell | `D01` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#DD" id="DD">DD</a> Yellow Koopa shell | `D01` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#DE" id="DE">DE</a> Group of 5 eeries, wave motion | `D3B` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#DF" id="DF">DF</a> Green bouncing Koopa shell | `D01` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#E0" id="E0">E0</a> 3 platforms on chains | `D62` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#E1" id="E1">E1</a> Ghost ceiling | `D3C` | `06` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#E2" id="E2">E2</a> Boo Buddies, counter clockwise | `D3C` | `06` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#E3" id="E3">E3</a> Boo Buddies, clockwise | `D3C` | `06` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#E4" id="E4">E4</a> Swooper bat ceiling | `D17` | `03` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#E5" id="E5">E5</a> Reappearing ghost, generator 2 | `D3C` | `06` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#E6" id="E6">E6</a> Candle flame background | `D39` | `02` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#E7" id="E7">E7</a> Auto-Scroll, Unused? | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#E8" id="E8">E8</a> Auto-Scroll | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#E9" id="E9">E9</a> Layer 2 Smash | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#EA" id="EA">EA</a> Layer 2 Scroll | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#EB" id="EB">EB</a> Unused | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#EC" id="EC">EC</a> Unused | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#ED" id="ED">ED</a> Layer 2 Falls | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#EE" id="EE">EE</a> Unused | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#EF" id="EF">EF</a> Layer 2 Scroll | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#F0" id="F0">F0</a> Unused | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#F1" id="F1">F1</a> Unused | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#F2" id="F2">F2</a> Layer 2 On/Off Switch controlled | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#F3" id="F3">F3</a> Auto-Scroll level | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#F4" id="F4">F4</a> Fast BG scroll | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#F5" id="F5">F5</a> Layer 2 sink/rise | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#F6" id="F6">F6</a> Unused, fatal error | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#F7" id="F7">F7</a> Unused, fatal error | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#F8" id="F8">F8</a> Unused, fatal error | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#F9" id="F9">F9</a> Unused, fatal error | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#FA" id="FA">FA</a> Unused, fatal error | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#FB" id="FB">FB</a> Unused, fatal error | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#FC" id="FC">FC</a> Unused, fatal error | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#FD" id="FD">FD</a> Unused, fatal error | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#FE" id="FE">FE</a> Unused, fatal error | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#FF" id="FF">FF</a> Unused, fatal error | `N/A` | `N/A` | `N/A` |
 
 ***
 
