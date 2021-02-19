@@ -5,9 +5,9 @@
 *** 
 
 ### Sprite ExGFX usage & info
-This table contains information the tile usage and buffer cost of each sprite, alongside with the ExGFX slots they use.
+This table contains information the tile usage and buffer cost of each sprite alongside with the ExGFX slot(s) they use.
 
-If a sprite has **N/A** in their ExGFX, Tiles and Buffer cost fields, it means that it isn't using DSS.
+If a sprite has **N/A** in their `ExGFX`, `Tiles` and `Buffer cost` columns it means that it isn't using DSS.
 
 | Sprite | ExGFX ID | Tiles | Buffer cost |
 | :-- | :-: | :-: | :-: |
@@ -272,4 +272,4 @@ If a sprite has **N/A** in their ExGFX, Tiles and Buffer cost fields, it means t
 
 ### Adding more sprite ExGFXs
 
-wip
+WIP
