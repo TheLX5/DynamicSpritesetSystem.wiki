@@ -9,6 +9,8 @@ This table contains information the tile usage and buffer cost of each sprite al
 
 If a sprite has **N/A** in their `ExGFX`, `Tiles` and `Buffer cost` columns it means that it isn't using DSS.
 
+WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is wrong.)
+
 | Sprite | ExGFX ID | Tiles | Buffer cost |
 | :-- | :-: | :-: | :-: |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#00" id="00">00</a> Green Koopa no shell | `D02` | `5` | `1` |
