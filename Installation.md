@@ -9,7 +9,6 @@ Requirements:
 
 *** 
 Installation process:
-1. Patch asm/dynamic_spritesets.asm with asar
+1. Install PIXI's ASM hacks
 2. Apply the included UberASM scripts to your ROM
-3. Apply PIXI's ASM hacks
-4. Enjoy
+3. Enjoy
