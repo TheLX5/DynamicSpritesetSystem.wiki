@@ -99,9 +99,9 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#53" id="53">53</a> Throw block sprite | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#54" id="54">54</a> Climbing net door | `D33` | `8` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#55" id="55">55</a> Checkerboard platform, horizontal | `D65` | `3` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#56" id="56">56</a> Flying rock platform, horizontal | `D53` | `3` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#56" id="56">56</a> Flying rock platform, horizontal | `D53` | `4` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#57" id="57">57</a> Checkerboard platform, vertical | `D65` | `3` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#58" id="58">58</a> Flying rock platform, vertical | `D53` | `3` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#58" id="58">58</a> Flying rock platform, vertical | `D53` | `4` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#59" id="59">59</a> Turn block bridge, horizontal and vertical | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#5A" id="5A">5A</a> Turn block bridge, horizontal | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#5B" id="5B">5B</a> Brown platform floating in water | `D62` | `3` | `1` |
@@ -175,7 +175,7 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9F" id="9F">9F</a> Banzai Bill | `D1D` | `12` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A0" id="A0">A0</a> Activates Bowser scene | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A1" id="A1">A1</a> Bowser's bowling ball | `N/A` | `N/A` | `N/A` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A2" id="A2">A2</a> MechaKoopa | `D60` | `8` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A2" id="A2">A2</a> MechaKoopa | `D60` | `9` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A3" id="A3">A3</a> Grey platform on chain | `D62` | `3` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A4" id="A4">A4</a> Floating Spike ball | `D55` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A5" id="A5">A5</a> Fuzzball/Sparky, ground-guided | `D32` | `1` | `1` |
@@ -205,7 +205,7 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#BD" id="BD">BD</a> Sliding Koopa without a shell | `D03` | `4` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#BE" id="BE">BE</a> Swooper bat | `D17` | `3` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#BF" id="BF">BF</a> Mega Mole | `D1C` | `8` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C0" id="C0">C0</a> Grey platform on lava | `D53` | `3` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C0" id="C0">C0</a> Grey platform on lava | `D53` | `4` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C1" id="C1">C1</a> Flying grey turnblocks | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C2" id="C2">C2</a> Blurp fish | `D49` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#C3" id="C3">C3</a> Porcu-Puffer fish | `D50` | `5` | `1` |
