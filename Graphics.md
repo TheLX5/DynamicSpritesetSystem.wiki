@@ -27,7 +27,7 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#0B" id="0B">0B</a> Red horizontal flying Koopa | `D00` | `5` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#0C" id="0C">0C</a> Yellow Koopa with wings | `D00` | `5` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#0D" id="0D">0D</a> Bob-omb | `D0B` | `2` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#0E" id="0E">0E</a> Keyhole | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#0E" id="0E">0E</a> Keyhole | `D71` | `1` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#0F" id="0F">0F</a> Goomba | `D04` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#10" id="10">10</a> Bouncing Goomba with wings | `D04` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#11" id="11">11</a> Buzzy Beetle | `D13` | `5` | `1` |
@@ -39,12 +39,12 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#17" id="17">17</a> Fish, created from generator | `D07` | `4` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#18" id="18">18</a> Surface jumping fish | `D07` | `4` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#19" id="19">19</a> Display text from level Message Box #1 | `N/A` | `N/A` | `N/A` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1A" id="1A">1A</a> Classic Piranha Plant | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1A" id="1A">1A</a> Classic Piranha Plant | `D05`,`D1A` | `3` | `2` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1B" id="1B">1B</a> Bouncing football in place | `D11` | `1` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1C" id="1C">1C</a> Bullet Bill | `D12` | `4` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1D" id="1D">1D</a> Hopping flame | `D14` | `3` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1E" id="1E">1E</a> Lakitu | `D09` | `5` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1F" id="1F">1F</a> Magikoopa | `D2C` | `5` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#1F" id="1F">1F</a> Magikoopa | `D2C`,`D2D` | `6` | `2` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#20" id="20">20</a> Magikoopa's magic | `D2D` | `1` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#21" id="21">21</a> Moving coin | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#22" id="22">22</a> Green vertical net Koopa | `D30` | `10` | `1` |
@@ -55,15 +55,15 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#27" id="27">27</a> Thwimp | `D2B` | `1` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#28" id="28">28</a> Big Boo | `D3E` | `17` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#29" id="29">29</a> Koopa Kid | `N/A` | `N/A` | `N/A` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2A" id="2A">2A</a> Upside down Piranha Plant | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2A" id="2A">2A</a> Upside down Piranha Plant | `D05`,`D1A` | `3` | `2` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2B" id="2B">2B</a> Sumo Brother's fire lightning | `D23` | `1` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2C" id="2C">2C</a> Yoshi egg | `D67` | `3` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2D" id="2D">2D</a> Baby green Yoshi | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2E" id="2E">2E</a> Spike Top | `D16` | `6` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#2F" id="2F">2F</a> Portable spring board | `D57` | `1` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#30" id="30">30</a> Dry Bones, throws bones | `D26` | `4` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#31" id="31">31</a> Bony Beetle | `D25` | `4` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#32" id="32">32</a> Dry Bones, stay on ledge | `D26` | `4` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#30" id="30">30</a> Dry Bones, throws bones | `D26`,`D27`,`D28` | `10` | `3` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#31" id="31">31</a> Bony Beetle | `D25`,`D27` | `8` | `2` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#32" id="32">32</a> Dry Bones, stay on ledge | `D26`,`D27` | `8` | `2` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#33" id="33">33</a> Fireball | `D6C` | `1` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#34" id="34">34</a> Boss fireball | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#35" id="35">35</a> Green Yoshi | `N/A` | `N/A` | `N/A` |
@@ -75,15 +75,15 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#3B" id="3B">3B</a> Urchin, wall detect | `D4F` | `5` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#3C" id="3C">3C</a> Urchin, wall follow | `D4F` | `5` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#3D" id="3D">3D</a> Rip Van Fish | `D4A` | `5` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#3E" id="3E">3E</a> POW | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#3E" id="3E">3E</a> POW | `D73` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#3F" id="3F">3F</a> Para-Goomba | `D0E` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#40" id="40">40</a> Para-Bomb | `D0F` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#41" id="41">41</a> Dolphin, horizontal | `D4B` | `6` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#42" id="42">42</a> Dolphin2, horizontal | `D4B` | `6` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#43" id="43">43</a> Dolphin, vertical | `D4C` | `2` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#44" id="44">44</a> Torpedo Ted | `D4D` | `3` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#44" id="44">44</a> Torpedo Ted | `D4D`,`D4E` | `5` | `2` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#45" id="45">45</a> Directional coins | `N/A` | `N/A` | `N/A` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#46" id="46">46</a> Diggin' Chuck | `D43` | `7` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#46" id="46">46</a> Diggin' Chuck | `D40`,`D41`,`D43` | `24` | `3` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#47" id="47">47</a> Swimming/Jumping fish | `D07` | `4` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#48" id="48">48</a> Diggin' Chuck's rock | `D44` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#49" id="49">49</a> Growing/shrinking pipe end | `D15` | `2` | `1` |
@@ -92,8 +92,8 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#4C" id="4C">4C</a> Exploding Block | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#4D" id="4D">4D</a> Ground dwelling Monty Mole | `D21` | `5` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#4E" id="4E">4E</a> Ledge dwelling Monty Mole | `D21` | `5` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#4F" id="4F">4F</a> Jumping Piranha Plant | `D05` | `2` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#50" id="50">50</a> Jumping Piranha Plant, spit fire | `D05` | `2` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#4F" id="4F">4F</a> Jumping Piranha Plant | `D05`,`D06` | `3` | `2` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#50" id="50">50</a> Jumping Piranha Plant, spit fire | `D05`,`D06` | `3` | `2` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#51" id="51">51</a> Ninji | `D1B` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#52" id="52">52</a> Moving ledge hole in ghost house | `D6E` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#53" id="53">53</a> Throw block sprite | `N/A` | `N/A` | `N/A` |
@@ -112,10 +112,10 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#60" id="60">60</a> Flat green switch palace switch | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#61" id="61">61</a> Floating skulls | `D19` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#62" id="62">62</a> Brown platform, line-guided | `D62` | `3` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#63" id="63">63</a> Checker/brown platform, line-guided | `N/A` | `N/A` | `N/A` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#64" id="64">64</a> Rope mechanism, line-guided | `D47` | `2` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#65" id="65">65</a> Chainsaw, line-guided | `D46` | `2` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#66" id="66">66</a> Upside down chainsaw, line-guided | `D46` | `2` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#63" id="63">63</a> Checker/brown platform, line-guided | `D62` or `D65` | `3` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#64" id="64">64</a> Rope mechanism, line-guided | `D47`,`D45` | `5` | `2` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#65" id="65">65</a> Chainsaw, line-guided | `D46`,`D45` | `5` | `2` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#66" id="66">66</a> Upside down chainsaw, line-guided | `D46`,`D45` | `5` | `2` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#67" id="67">67</a> Grinder, line-guided | `D34` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#68" id="68">68</a> Fuzz ball, line-guided | `D48` | `1` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#69" id="69">69</a> Unused | `N/A` | `N/A` | `N/A` |
@@ -123,8 +123,8 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6B" id="6B">6B</a> Spring board, left wall | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6C" id="6C">6C</a> Spring board, right wall | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6D" id="6D">6D</a> Invisible solid block | `N/A` | `N/A` | `N/A` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6E" id="6E">6E</a> Dino Rhino | `D5D` | `13` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6F" id="6F">6F</a> Dino Torch | `D5E` | `5` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6E" id="6E">6E</a> Dino Rhino | `D5D`,`D5F` | `21` | `2` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#6F" id="6F">6F</a> Dino Torch | `D5E`,`D5F` | `13` | `2` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#70" id="70">70</a> Pokey | `D1F` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#71" id="71">71</a> Super Koopa, red cape | `D51` | `7` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#72" id="72">72</a> Super Koopa, yellow cape | `D51` | `7` | `1` |
@@ -141,13 +141,13 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#7D" id="7D">7D</a> Balloon | `DE4` | `1` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#7E" id="7E">7E</a> Flying Red coin | `D6F` | `1` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#7F" id="7F">7F</a> Flying yellow 1-Up | `DE0` | `1` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#80" id="80">80</a> Key | `N/A` | `N/A` | `N/A` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#81" id="81">81</a> Changing item from translucent block | `N/A` | `N/A` | `N/A` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#82" id="82">82</a> Bonus game sprite | `DFE` | `1` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#80" id="80">80</a> Key | `D70` | `1` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#81" id="81">81</a> Changing item from translucent block | `DE0`,`DE1`,`DE2`,`DE3` | `4` | `4` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#82" id="82">82</a> Bonus game sprite | `DFE`,`DE0`,`DE1`,`DE3` | `4` | `4` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#83" id="83">83</a> Left flying question block | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#84" id="84">84</a> Flying question block | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#85" id="85">85</a> Unused (Pretty sure) | `N/A` | `N/A` | `N/A` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#86" id="86">86</a> Wiggler | `D0D` | `4` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#86" id="86">86</a> Wiggler | `D0D`,`D0A` | `5` | `2` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#87" id="87">87</a> Lakitu's cloud | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#88" id="88">88</a> Unused (Winged cage sprite) | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#89" id="89">89</a> Layer 3 smash | `N/A` | `N/A` | `N/A` |
@@ -158,19 +158,19 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#8E" id="8E">8E</a> Invisible "Warp Hole" blocks | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#8F" id="8F">8F</a> Scale platforms | `D52` | `1` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#90" id="90">90</a> Large green gas bubble | `D6D` | `8` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#91" id="91">91</a> Chargin' Chuck | `D41` | `13` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#92" id="92">92</a> Splittin' Chuck | `D41` | `13` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#93" id="93">93</a> Bouncin' Chuck | `D41` | `13` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#94" id="94">94</a> Whistlin' Chuck | `D41` | `13` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#95" id="95">95</a> Clapin' Chuck | `D41` | `13` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#96" id="96">96</a> Unused (Chargin' Chuck clone) | `D41` | `13` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#97" id="97">97</a> Puntin' Chuck | `D42` | `7` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#98" id="98">98</a> Pitchin' Chuck | `D42` | `7` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#91" id="91">91</a> Chargin' Chuck | `D41`,`D40` | `17` | `2` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#92" id="92">92</a> Splittin' Chuck | `D41`,`D40` | `17` | `2` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#93" id="93">93</a> Bouncin' Chuck | `D41`,`D40` | `17` | `2` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#94" id="94">94</a> Whistlin' Chuck | `D41`,`D40` | `17` | `2` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#95" id="95">95</a> Clapin' Chuck | `D41`,`D40` | `17` | `2` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#96" id="96">96</a> Unused (Chargin' Chuck clone) | `D41`,`D40` | `17` | `2` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#97" id="97">97</a> Puntin' Chuck | `D42`,`D41`,`D40` | `24` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#98" id="98">98</a> Pitchin' Chuck | `D42`,`D41`,`D40` | `24` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#99" id="99">99</a> Volcano Lotus | `D1E` | `3` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9A" id="9A">9A</a> Sumo Brother | `D22` | `11` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9B" id="9B">9B</a> Hammer Brother | `D59` | `3` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9C" id="9C">9C</a> Flying blocks for Hammer Brother | `N/A` | `N/A` | `N/A` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9D" id="9D">9D</a> Bubble with sprite | `D0C` | `1` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9D" id="9D">9D</a> Bubble with sprite | `D0C`,`D0A` and `D04`,`D07`,`D0B` or ,`DE0` | `3` | `3` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9E" id="9E">9E</a> Ball and Chain | `D2E` | `2` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#9F" id="9F">9F</a> Banzai Bill | `D1D` | `12` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A0" id="A0">A0</a> Activates Bowser scene | `N/A` | `N/A` | `N/A` |
@@ -182,7 +182,7 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A6" id="A6">A6</a> HotHead, ground-guided | `D31` | `3` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A7" id="A7">A7</a> Iggy's ball | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A8" id="A8">A8</a> Blargg | `D18` | `8` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A9" id="A9">A9</a> Reznor | `D66` | `10` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#A9" id="A9">A9</a> Reznor | `N/A` | `N/A` | `N/A` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#AA" id="AA">AA</a> Fishbone | `D29` | `3` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#AB" id="AB">AB</a> Rex | `D20` | `6` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#AC" id="AC">AC</a> Wooden Spike, moving down and up | `D35` | `2` | `1` |
@@ -198,7 +198,7 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B6" id="B6">B6</a> Reflecting fireball | `D38` | `1` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B7" id="B7">B7</a> Carrot Top lift, upper right | `D5B` | `3` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B8" id="B8">B8</a> Carrot Top lift, upper left | `D5B` | `3` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B9" id="B9">B9</a> Info Box | `N/A` | `N/A` | `N/A` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#B9" id="B9">B9</a> Info Box | `D74` | `1` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#BA" id="BA">BA</a> Timed lift | `D5C` | `3` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#BB" id="BB">BB</a> Grey moving castle block | `D2F` | `4` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#BC" id="BC">BC</a> Bowser statue | `D36` | `4` | `1` |
