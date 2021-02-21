@@ -7,7 +7,6 @@ This section includes several ways that you can interact with this system. More 
 * [Simple GFX routine](#simple-gfx-routine)
 * [Handling 8x8 tiles](#handling-8x8-tiles)
 * [Loading multiple ExGFX](#loading-multiple-exgfx)
-* [Limit amount of tiles modified by DSS](#limit-amount-of-tiles-modified-by-dss)
 
 ***
 
@@ -34,7 +33,10 @@ If you're drawing tiles with a loop you could opt for this other approach:
    tax                      ; transfer it to X, X is preferred because it supports long addressing
    lda !dss_tile_buffer,x   ; load the tile data from !dss_tile_buffer
    plx                      ; get back your previous X
+   sta $6302,y              ; store tile number
 ~~~
+
+***
 
 ### Simple GFX routine
 
@@ -62,14 +64,67 @@ graphics_routine:
    rts
 ~~~
 
-### Handling 8x8 tiles
+***
 
-WIP
+### Handling 8x8 tiles
+The most viable way I've found to take care of 8x8 tiles is to multiply every tilemap index by 4 and have a small 4 byte table to get the offset of each 8x8 tile.
+
+~~~
+   phx                        ; preserve X just in case 
+   ldx $02                    ; let's assume your animation index (or whatever you use to select tiles) is at $02
+   lda tilemap,x              ; load the correct tile index to use
+   pha                        ; preserve the tile index
+   and #$03                   ; use the lower 2 bits to determine which tile to show inside of a 16x16 tile
+   tax                        ; transfer that to X
+   lda small_tile_offsets,x   ; load the correct tile number offset
+   sta $0F                    ; save the the tile number offset
+   pla                        ; recover tile index
+   lsr #2                     ; divide it by 4, we don't need the lower 2 bits
+   tax                        ; transfer it to X
+   lda !dss_tile_buffer,x     ; select the desired 16x16 tile based on the math above
+   ora $0F                    ; add the necessary offset to the 16x16 tile in case a 8x8 is supposed to be drawn
+   sta $6302,y                ; store tile number
+   plx                        ; recover X
+
+tilemap:                      ; example of tilemap indexes
+   db $04                     ; this will load the top left 8x8 tile inside of the second 16x16 tile (this is you load 16x16 tiles)
+   db $02                     ; this will load the bottom left 8x8 tile INSIDE of the first 16x16 tile
+   db $0F                     ; this will load the bottom right 8x8 tile INSIDE of the fourth 16x16 tile
+   db $09                     ; this will load the top right 8x8 tile inside of the third 16x16 tile
+
+small_tile_offsets:           ; this table holds the offsets to add to any 16x16 tile
+   db $00,$01,$10,$11
+~~~
+
+***
 
 ### Loading multiple ExGFX 
+Loading multiple ExGFX files is how the Chuck is handled in this project. The idea just works because `!dss_tile_buffer` is **never** cleared between calls to `find_and_queue_gfx` and it never modifies values that it doesn't require to modify.
 
-WIP
+~~~
+.find_D90
+   lda #$90
+   jsl find_and_queue_gfx
+   bcs .loaded_D90
+   rts
+.loaded_D90
+   lda !dss_tile_buffer+$00   ; copy the first tile number to the fourth value of the buffer
+   sta !dss_tile_buffer+$03
+   lda !dss_tile_buffer+$01   ; copy the second tile number to the fifth value of the buffer
+   sta !dss_tile_buffer+$04
 
-### Limit amount of tiles modified by DSS
-
-WIP
+.find_D91
+   lda #$91                   ; find or queue ExGFX D91
+   jsl find_and_queue_gfx
+   bcs .loaded_D91
+   rts                        ; return because ExGFX D91 isn't loaded yet
+.loaded_D91
+                              ; at this point !dss_tile_buffer should have the data of both ExGFX D90 and D91
+                              ; which would be arranged like this:
+                              ;    first tile: ExGFX D91
+                              ;    second tile: ExGFX D91
+                              ;    third tile: ExGFX D91
+                              ;    fourth tile: ExGFX D90
+                              ;    fifth tile: ExGFX D90
+                              ; this is assuming ExGFX D91 is 3 tiles long and D90 is two tiles long
+~~~
