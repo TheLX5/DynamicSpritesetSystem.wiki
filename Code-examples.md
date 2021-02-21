@@ -99,7 +99,7 @@ small_tile_offsets:           ; this table holds the offsets to add to any 16x16
 ***
 
 ### Loading multiple ExGFX 
-Loading multiple ExGFX files is how the Chuck is handled in this project. The idea just works because `!dss_tile_buffer` is **never** cleared between calls to `find_and_queue_gfx` and it never modifies values that it doesn't require to modify.
+Loading multiple ExGFX files is how the [Chuck](https://github.com/TheLX5/DynamicSpritesetSystem/blob/master/pixi/asm/dss/original_sprites/chucks.asm#L171) is handled in this project. The idea just works because `!dss_tile_buffer` is **never** cleared between calls to `find_and_queue_gfx` and it never modifies values that it doesn't require to modify.
 
 ~~~
 .find_D90
