@@ -8,6 +8,8 @@
 * [Can I use different skins/graphics alongside the existing ones?](#skin-sprites)
 * [Can you convert a sprite for me? :3](#request-sprites)
 * [Can I use this in an already edited ROM or on going SMW hack?](#not-clean)
+* [I can't insert PIXI into my ROM :(](#pixi-list)
+* [PIXI keeps asking for a list.txt file and it wasn't included with DSS!](#pixi-list-2)
 
 ***
 
@@ -70,6 +72,16 @@ HAHAHAHAHA. No.
 **Can I use this in an already edited ROM or on going SMW hack?**<a id="not-clean"/>
 
 Yes, but actually no. You totally can! But there's no way to know if it'll crash or not and I really don't care about the outcome of doing such thing.
+
+***
+
+**I can't insert PIXI into my ROM :(**<a id="pixi-list"/>
+If you don't have any sprites to be inserted with PIXI, create a blank list file and then insert PIXI again.
+
+*** 
+
+**PIXI keeps asking for a list.txt file and it wasn't included!**<a id="pixi-list-2"/>
+Create a blank list file and try again.
 
 ***
 
