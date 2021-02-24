@@ -76,11 +76,13 @@ Yes, but actually no. You totally can! But there's no way to know if it'll crash
 ***
 
 **I can't insert PIXI into my ROM :(**<a id="pixi-list"/>
+
 If you don't have any sprites to be inserted with PIXI, create a blank list file and then insert PIXI again.
 
 *** 
 
 **PIXI keeps asking for a list.txt file and it wasn't included!**<a id="pixi-list-2"/>
+
 Create a blank list file and try again.
 
 ***
