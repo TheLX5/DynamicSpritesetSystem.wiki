@@ -40,6 +40,7 @@ Insert the following **gamemode** codes into your UberASMTool list and then inse
 
 ~~~
 04	prepare_title_screen.asm
+07	title_screen.asm
 11	load_level.asm
 14	level.asm
 ~~~
