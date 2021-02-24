@@ -21,6 +21,5 @@ Any question I receive will most likely replied with a link to this wiki unless 
   * [Non-Dynamic Podoboo patch](https://www.smwcentral.net/?p=section&a=details&id=12452)
 * Sonikku
   * [Smoke Image Consistency-ifier](https://www.smwcentral.net/?p=section&a=details&id=25194)
-
-### Testers
-* none so far!
+* Testers
+  * none so far!
