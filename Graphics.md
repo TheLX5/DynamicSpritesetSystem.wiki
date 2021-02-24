@@ -280,7 +280,7 @@ To add another Sprite ExGFX you must create a 1KiB, 2KiB or 3KiB file with the g
 
 Once the ExGFX are placed in the folder, you can now proceed to add their tile length to a table inside [`pixi/asm/dss/exgfx_lenght.asm`](https://github.com/TheLX5/DynamicSpritesetSystem/blob/master/pixi/asm/dss/exgfx_lenght.asm). The table has $01 means 1 16x16 tile, $02 means 2 16x16 tiles and so on. $00 is treated as an empty file, so this table is 100% required to be properly filled. A good practice would be to document the contents of each ExGFX, that's why you can use the comments at the same file for each entry in the table.
 
-At this point the ExGFX can be safely used with DSS in anything you want.
+At this point the ExGFX can be safely used with DSS in anything you want. Read the [documentation](https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Documentation) or the [code examples](https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Code-examples) sections in this wiki to know how to use your new ExGFX.
 
 **The following instructons are 100% optional**
 
