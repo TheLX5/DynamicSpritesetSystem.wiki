@@ -1,8 +1,12 @@
 ## Contents
+* [v0.03](#v003)
 * [v0.02](#v002)
 * [v0.01](#v001)
 
 ***
+
+### v0.03
+* Spinning coins no longer crash the game
 
 ### v0.02
 * Fixed an issue with Yoshi's growing animation
