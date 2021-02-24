@@ -23,13 +23,13 @@ Insert the included GFX files into your ROM.
 Copy your the contents of the `pixi` folder to your own PIXI directory.
 
 ### Step 4
-Run PIXI **every time via command line input** with the following parameters and the ROM inside the PIXI directory:
+Run PIXI **every time via command line input** with the following parameters and the ROM inside PIXI's directory:
 
 ~~~
 "pixi.exe" -ssc "append.ssc" -s16 "append.s16" -mwt "append.mwt" -mw2 "append.mw2" "YOUR_ROM_NAME.smc"
 ~~~
 
-Of course you can alter it to match your requirements like changing the directory or making a batch/powershell/python script to install it automatically.
+Of course you can alter it to match your requirements like changing the directory or making a batch/powershell/python script.
 
 **Note:** Every time you require to use PIXI, you **need** to run it with the same parameters listed above. Otherwise the displays in LM will look like absolute garbage!
 
