@@ -31,7 +31,7 @@ Run PIXI **every time via command line input** with the following parameters and
 
 Of course you can alter it to match your requirements like changing the directory or making a batch/powershell/python script.
 
-**Note:** Every time you require to use PIXI, you **need** to run it with the same parameters listed above. Otherwise the displays in LM will look like absolute garbage!
+**Note:** Every time you require to use PIXI you **need** to run it with the same parameters listed above. Otherwise the displays in Lunar Magic will look like absolute garbage!
 
 ### Step 5
 Copy the contents of the `uberasm` folder to your own UberASMTool directory.
