@@ -7,6 +7,7 @@
 
 ### v0.03
 * Spinning coins no longer crash the game
+* Score sprites no longer show garbage tiles
 
 ### v0.02
 * Fixed an issue with Yoshi's growing animation
