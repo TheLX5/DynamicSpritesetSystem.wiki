@@ -33,4 +33,6 @@ Any question I receive will most likely replied with a link to this wiki unless 
 * Sonikku
   * [Smoke Image Consistency-ifier](https://www.smwcentral.net/?p=section&a=details&id=25194)
 * Testers
-  * none so far!
+  * Ayami
+  * gusano
+  * yupilongas
