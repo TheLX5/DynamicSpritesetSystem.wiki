@@ -5,6 +5,7 @@ This package of ASM hacks allows the users to automatically fill their VRAM area
 <hr>
 
 **Disclaimer**
+
 This project was started to completely remove the time spent building manually a spriteset for my very own purposes and took decisions that fulfilled my requirements. If you find anything that isn't ideal for your very own project I'm sorry about that, but it's not likely that any changes will be made for your specific purposes.
 
 I will not provide any kind of support about this system. It's a very complex package that modifies a lot of parts of the ROM and providing support in such cases is outright impossible.
