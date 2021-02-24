@@ -36,6 +36,7 @@
   * [!dss_custom_sprite_copy](#dss_custom_sprite_copy)
   * [!dss_extended_sprite_copy](#dss_extended_sprite_copy)
   * [!dss_cluster_sprite_copy](#dss_cluster_sprite_copy)
+* [Patch signature](#patch-signature)
 
 ***
 
@@ -174,3 +175,9 @@ init:
 | `!dss_custom_sprite_copy` | 22 bytes | <a id="dss_custom_sprite_copy"/>Copy of the custom sprite number table ($7FAB10). |
 | `!dss_extended_sprite_copy` | 10 bytes | <a id="dss_extended_sprite_copy"/>Copy of the extended sprite number table ($170B). |
 | `!dss_cluster_sprite_copy` | 20 bytes | <a id="dss_cluster_sprite_copy"/>Copy of the cluster sprite table ($1892). |
+
+*** 
+
+## Patch signature
+
+This patch leaves a small signature of data at `$01DF78`. The first three bytes spell "DSS" and the last two bytes are used for the version number.
