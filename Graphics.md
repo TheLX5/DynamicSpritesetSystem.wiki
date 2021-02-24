@@ -9,7 +9,7 @@ This table contains information the tile usage and buffer cost of each sprite al
 
 If a sprite has **N/A** in their `ExGFX`, `Tiles` and `Buffer cost` columns it means that it isn't using DSS.
 
-WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is wrong.)
+`Buffer cost` means how many ExGFX uses and there's only 8 buffers available at any given time. If you try to load a lot of different sprites at once you will run out of buffers and graphics will begin overwritting themselves before they're even uploaded to VRAM! This shouldn't be an issue during normal gameplay, but it will surely be an actual issue on level load or boss rooms.
 
 | Sprite | ExGFX ID | Tiles | Buffer cost |
 | :-- | :-: | :-: | :-: |
@@ -274,4 +274,14 @@ WIP (some sprites use more than one ExGFX file therefore their `Buffer cost` is 
 
 ### Adding more sprite ExGFXs
 
-WIP
+To add another Sprite ExGFX you must create a 1KiB, 2KiB or 3KiB file with the graphics you want to load with any resource you wish. Its ID should be between D00-DFF unless `!dss_exgfx` is set to another ExGFX page.
+
+**Note:** To ensure the system properly reacts to your ExGFX files, you must be 100% it has one of the three sizes mentioned before, any other size may misbehave.
+
+Once the ExGFX are placed in the folder, you can now proceed to add their tile length to a table inside [`pixi/asm/dss/exgfx_lenght.asm`](https://github.com/TheLX5/DynamicSpritesetSystem/blob/master/pixi/asm/dss/exgfx_lenght.asm). The table has $01 means 1 16x16 tile, $02 means 2 16x16 tiles and so on. $00 is treated as an empty file, so this table is 100% required to be properly filled. A good practice would be to document the contents of each ExGFX, that's why you can use the comments at the same file for each entry in the table.
+
+**The following instructons are 100% optional**
+
+The system always tries to load graphics of recently generated/spawned sprites, this is super useful to avoid 1 frame delays on their GFX loading if there's not a lot of things in the queue. To properly use this feature you need to edit a table corresponding to your sprite number (be it regular, custom, extended or cluster) which is located in [`pixi/asm/dss/exgfx_ids.asm`](https://github.com/TheLX5/DynamicSpritesetSystem/blob/master/pixi/asm/dss/exgfx_ids.asm).
+
+To keep everything super organized, it's a good practice to also keep a track of defines for the ExGFXs used so everything remains consistent with the base patch. There's a bunch of "empty"/"unused" defines in [`pixi/asm/ExtraDefines/dynamic_spritesets_defines.asm`](https://github.com/TheLX5/DynamicSpritesetSystem/blob/master/pixi/asm/ExtraDefines/dynamic_spritesets_defines.asm) which can be used for this.
