@@ -30,6 +30,8 @@ Of course you can alter it to match your requirements like changing the director
 
 **Note:** Every time you require to use PIXI you **need** to run it with the same parameters listed above. Otherwise the displays in Lunar Magic will look like absolute garbage!
 
+**Note 2**: Remember to move the `.ssc`, `.s16`, `.mwt` and `.mw2` files PIXI generates to your ROM's directory.
+
 ### Step 4
 Copy the contents of the `uberasm` folder to your own UberASMTool directory.
 
