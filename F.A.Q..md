@@ -7,6 +7,7 @@
 * [Is there any tool to convert existing custom sprites to DSS?](#convert-sprites)
 * [Can I use different skins/graphics alongside the existing ones?](#skin-sprites)
 * [Can you convert a sprite for me? :3](#request-sprites)
+* [Can I use this in an already edited ROM or on going SMW hack?](#not-clean)
 
 ***
 
@@ -63,6 +64,12 @@ Unless you have plans to code this yourself, no. You can't use skins in sprites 
 **Can you convert a sprite for me? :3**<a id="request-sprites"/>
 
 HAHAHAHAHA. No.
+
+***
+
+**Can I use this in an already edited ROM or on going SMW hack?**<a id="not-clean"/>
+
+Yes, but actually no. You totally can! But there's no way to know if it'll crash or not and I really don't care about the outcome of doing such thing.
 
 ***
 
