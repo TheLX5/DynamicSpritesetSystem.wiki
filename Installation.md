@@ -11,18 +11,18 @@ Requirements:
 
 ## Installation process
 
-#### Step 1
+### Step 1
 Grab a **clean** Super Mario World USA ROM and patch it with SA-1 Pack.
 
 **Note**: I can't guarantee it'll work fine on already edited ROMs. If you are using hex edits or patches that alter the graphics of sprites, then most likely won't play very well!
 
-#### Step 2
+### Step 2
 Insert the included GFX files into your ROM.
 
-#### Step 3
+### Step 3
 Copy your the contents of the `pixi` folder to your own PIXI directory.
 
-#### Step 4
+### Step 4
 Run PIXI **every time via command line input** with the following parameters and the ROM inside the PIXI directory:
 
 ~~~
@@ -33,7 +33,7 @@ Of course you can alter it to match your requirements like changing the director
 
 **Note:** Every time you require to use PIXI, you **need** to run it with the same parameters listed above. Otherwise the displays in LM will look like absolute garbage!
 
-#### Step 5
+### Step 5
 Copy the contents of the `uberasm` folder to your own UberASMTool directory.
 
 ### Step 6
