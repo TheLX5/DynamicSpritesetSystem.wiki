@@ -15,7 +15,7 @@ If a sprite has **N/A** in their `ExGFX`, `Tiles` and `Buffer cost` columns it m
 | :-- | :-: | :-: | :-: |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#00" id="00">00</a> Green Koopa no shell | `D02` | `5` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#01" id="01">01</a> Red Koopa no shell | `D02` | `5` | `1` |
-| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#02" id="02">02</a> Blue Koopa no shell | `D03` | `4` | `1` |
+| <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#02" id="02">02</a> Blue Koopa no shell | `D03` | `5` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#03" id="03">03</a> Yellow Koopa no shell | `D02` | `5` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#04" id="04">04</a> Green Koopa | `D00` | `5` | `1` |
 | <a href="https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics#05" id="05">05</a> Red Koopa | `D00` | `5` | `1` |
