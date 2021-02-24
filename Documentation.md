@@ -180,4 +180,4 @@ init:
 
 ## Patch signature
 
-This patch leaves a small signature of data at `$01DF78`. The first three bytes spell "DSS" and the last two bytes are used for the version number.
+This patch leaves a small signature of data at `$01DF78`. The first three bytes spell "DSS" and the last two bytes are used for the version number in `XX.YY` format.
