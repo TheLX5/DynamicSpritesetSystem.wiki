@@ -9,6 +9,11 @@
 ***
 
 ## v0.06
+* Garbage collector now properly marks as unused graphics if `!dss_vram_dest` is changed
+* Made Bowser's bowling ball compatible
+* Bowser fight and Lemmy fight now work properly
+* Disabled special world graphics upload
+* Fixed dry bones showing a glitched tile if the projectile wasn't loaded
 * Fixed ground grinders crashing the game
 * Fixed mushroom in a buble using the wrong graphics
 * Fixed the boo stream's lead boo having glitched graphics
