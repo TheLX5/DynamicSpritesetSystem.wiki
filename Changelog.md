@@ -1,4 +1,5 @@
 ## Contents
+* [v0.06](#v006)
 * [v0.05](#v005)
 * [v0.04](#v004)
 * [v0.03](#v003)
@@ -6,6 +7,12 @@
 * [v0.01](#v001)
 
 ***
+
+## v0.06
+* Fixed ground grinders crashing the game
+* Fixed mushroom in a buble using the wrong graphics
+* Fixed the boo stream's lead boo having glitched graphics
+* Fixed the blurp not being properly flipped in certain situations
 
 ## v0.05
 * Fixed lava particles and bob-omb explosions using the second gfx page
