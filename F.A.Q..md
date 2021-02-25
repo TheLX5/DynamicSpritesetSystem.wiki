@@ -41,7 +41,7 @@ Possible causes:
 
 **How can I add more sprites to use this system?**<a id="more-sprites"/>
 
-Yes! You totally can. Read the [Graphics](https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics) section in this wiki.
+Read the [Graphics](https://github.com/TheLX5/DynamicSpritesetSystem/wiki/Graphics) section in this wiki to get started.
 
 ***
 
