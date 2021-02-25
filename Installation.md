@@ -36,7 +36,7 @@ Of course you can alter it to match your requirements like changing the director
 Copy the contents of the `uberasm` folder to your own UberASMTool directory.
 
 ### Step 5
-Insert the following **gamemode** codes into your UberASMTool list and then insert them into your ROM:
+Insert the following **level** and **gamemode** codes into your UberASMTool list and then insert them into your ROM:
 
 ~~~
 level:
