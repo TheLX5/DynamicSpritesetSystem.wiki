@@ -39,6 +39,12 @@ Copy the contents of the `uberasm` folder to your own UberASMTool directory.
 Insert the following **gamemode** codes into your UberASMTool list and then insert them into your ROM:
 
 ~~~
+level:
+D3	lemmy_wendy_fight.asm 
+1C7	bowser_fight.asm
+1F2	lemmy_wendy_fight.asm
+
+gamemode:
 04	prepare_title_screen.asm
 07	title_screen.asm
 11	load_level.asm
