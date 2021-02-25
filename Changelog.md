@@ -5,6 +5,16 @@
 
 ***
 
+## v0.05
+* Fixed lava particles and bob-omb explosions using the second gfx page
+* Fixed flat switch palace tilemap
+* Fixed a crash regarding line guided grinders
+* Reduced the possibility of having sprites not marking their graphics as uploaded
+* Item box's reserve item now shows correctly during fade-ins
+
+### v0.04
+* Fixed yoshi's fireball using the wrong graphics
+
 ### v0.03
 * Spinning coins no longer crash the game
 * Score sprites no longer show garbage tiles
