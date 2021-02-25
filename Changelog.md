@@ -13,6 +13,7 @@
 * Made Bowser's bowling ball compatible
 * Bowser fight and Lemmy fight now work properly
 * Disabled special world graphics upload
+* Added FindAndQueueGFX routine for PIXI
 * Fixed dry bones showing a glitched tile if the projectile wasn't loaded
 * Fixed ground grinders crashing the game
 * Fixed mushroom in a buble using the wrong graphics
