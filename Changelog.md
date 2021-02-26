@@ -1,4 +1,5 @@
 ## Contents
+* [v0.07](#v007)
 * [v0.06](#v006)
 * [v0.05](#v005)
 * [v0.04](#v004)
@@ -7,6 +8,10 @@
 * [v0.01](#v001)
 
 ***
+
+## v0.07
+* Fixed Spotlight's idle frame not having proper graphics
+* Made every mode 7 room (besides bowser) to work with DSS (in a very limited way)
 
 ## v0.06
 * Garbage collector now properly marks as unused graphics if `!dss_vram_dest` is changed
