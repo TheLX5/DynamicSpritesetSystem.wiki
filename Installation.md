@@ -40,9 +40,18 @@ Insert the following **level** and **gamemode** codes into your UberASMTool list
 
 ~~~
 level:
+CC	mode_7_fights.asm
 D3	lemmy_wendy_fight.asm 
+D9	mode_7_fights.asm
+DF	mode_7_fights.asm
+D5	mode_7_fights.asm
+E2	mode_7_fights.asm
+E5	mode_7_fights.asm
 1C7	bowser_fight.asm
+1DE	mode_7_fights.asm
+1EB	mode_7_fights.asm
 1F2	lemmy_wendy_fight.asm
+1F6	mode_7_fights.asm
 
 gamemode:
 04	prepare_title_screen.asm
