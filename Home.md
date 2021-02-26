@@ -13,6 +13,14 @@ This package of ASM hacks allows the users to automatically fill their VRAM area
 * Yoshi can exist in any environment, it can also coexist alongside Podoboos
 * Glass, ON/OFF and note blocks are now global
 
+***
+
+### Drawbacks
+Before you actually use DSS you have to keep in mind a few negative things that come with this:
+* You can't use different skins of sprites **without** using a disassembly. This means you can't have themed enemies or anything like that.
+* The system puts some pressure on the V-Blank period, it requires this to upload graphics to VRAM as soon as possible in small batches. This will limit how many ExAnimations and other related stuff you can have without seeing a flickering black bar at the top of the screen.
+* Loading compressed graphics can generate a 1 frame lag in case of _really_ CPU heavy situations. You have to put some thought behind your sprite placements if you ever encounter such lag spikes.
+
 *** 
 
 ### Disclaimer
