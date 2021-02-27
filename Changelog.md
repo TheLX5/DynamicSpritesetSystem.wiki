@@ -12,6 +12,7 @@
 ## v0.07
 * Fixed Spotlight's idle frame not having proper graphics
 * Made every mode 7 room (besides bowser) to work with DSS (in a very limited way)
+* Smushed shelless koopas no longer have a 1 frame delay to show their graphics
 
 ## v0.06
 * Garbage collector now properly marks as unused graphics if `!dss_vram_dest` is changed
