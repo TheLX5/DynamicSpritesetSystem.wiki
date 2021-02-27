@@ -6,6 +6,7 @@
 
 Requirements:
 * A Super Mario World USA ROM patched with [Vitor Vilela's SA-1 Pack 1.40 or superior](https://github.com/VitorVilela7/SA1-Pack/releases/latest)
+* [Lunar Magic 3.20 or superior](https://fusoya.eludevisibility.org/lm/program.html)
 * [PIXI 1.31 or superior](https://www.smwcentral.net/?p=section&a=details&id=26026)
 * [UberASMTool 1.4 or superior](https://www.smwcentral.net/?p=section&a=details&id=19982)
 
