@@ -1,4 +1,5 @@
 ## Contents
+* [v1.00](#v100)
 * [v0.07](#v007)
 * [v0.06](#v006)
 * [v0.05](#v005)
@@ -8,6 +9,21 @@
 * [v0.01](#v001)
 
 ***
+
+## v1.00
+* Included bounce sprites support
+* Added a way to predict if the sprite GFX can be used instantly instead of waiting for a frame
+  * This made possible to include bounce sprites support without an extra frame of delay
+* New batch of sprites that make use of DSS:
+  * Creating/Eating block
+  * Hammer bro. platform
+  * Light switch
+  * Flying question block
+  * Flying turn blocks
+  * Turn block bridge
+  * Throw blocks
+  * Exploding blocks
+  * Yoshi's fireballs
 
 ## v0.07
 * Fixed Spotlight's idle frame not having proper graphics
