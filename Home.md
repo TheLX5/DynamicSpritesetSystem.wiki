@@ -44,7 +44,12 @@ Any question I receive will most likely replied with a link to this wiki unless 
 ***
  
 ### Testers
+* anonimato
 * Ayami
+* Big Brawler
+* Carld923
 * gusano
+* IvanSword
 * JamesD28
+* LMPuny
 * yupilongas
