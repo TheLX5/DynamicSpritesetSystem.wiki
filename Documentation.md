@@ -36,6 +36,7 @@
   * [!dss_custom_sprite_copy](#dss_custom_sprite_copy)
   * [!dss_extended_sprite_copy](#dss_extended_sprite_copy)
   * [!dss_cluster_sprite_copy](#dss_cluster_sprite_copy)
+  * [!dss_bounce_sprite_copy](#dss_bounce_sprite_copy)
 * [Patch signature](#patch-signature)
 
 ***
@@ -43,7 +44,7 @@
 ## Routines
 
 ### find_and_queue_gfx
-This routine handles finding the tile number data of a given ExGFX ID OR queueing a ExGFX file to be uploaded to VRAM during the next frames.
+This routine handles finding the tile number data of a given ExGFX ID OR queueing a ExGFX file to be uploaded to VRAM during the next frames. Also, the routine can predict whether the sprite ExGFX will be loaded during the next V-Blank period or not. If it predicts that the GFX will be ready, the graphics become instantly available to use and will be marked as ready.
 
 For usage in custom sprites, use `%FindAndQueueGFX()` instead of `find_and_queue_gfx`.
 
@@ -175,6 +176,7 @@ init:
 | `!dss_custom_sprite_copy` | 22 bytes | <a id="dss_custom_sprite_copy"/>Copy of the custom sprite number table ($7FAB10). |
 | `!dss_extended_sprite_copy` | 10 bytes | <a id="dss_extended_sprite_copy"/>Copy of the extended sprite number table ($170B). |
 | `!dss_cluster_sprite_copy` | 20 bytes | <a id="dss_cluster_sprite_copy"/>Copy of the cluster sprite table ($1892). |
+| `!dss_bounce_sprite_copy` | 20 bytes | <a id="dss_bounce_sprite_copy"/>Copy of the bounce sprite table ($1699). |
 
 *** 
 
