@@ -12,8 +12,7 @@
 
 ## v1.00
 * Included bounce sprites support
-* Added a way to predict if the sprite GFX can be used instantly instead of waiting for a frame
-  * This made possible to include bounce sprites support without an extra frame of delay
+* Added a way to predict if the sprite GFX can be used instantly
 * New batch of sprites that make use of DSS:
   * Creating/Eating block
   * Hammer bro. platform
