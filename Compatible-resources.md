@@ -6,7 +6,7 @@ This page is going to be updated as soon I get compatible resources with the sys
 
 ***
 
-| Resource | Type | Requires<br>ExGFX | Download |
+| Resource | Type | Requires<br>extra ExGFX | Download |
 |:--|:-:|:-:|:--|
 | [SMB3 Chain Chomp v1.2](https://www.smwcentral.net/?p=section&a=details&id=6675) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/815268895316901919/ChainChomp.zip) |
 | [Hammer Bro](https://www.smwcentral.net/?p=section&a=details&id=16730) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/815600512954400768/HammerBroEdit.zip) |
