@@ -9,5 +9,10 @@ This page is going to be updated as soon I get compatible resources with the sys
 | Resource | Type | Requires<br>ExGFX | Download |
 |:--|:-:|:-:|:--|
 | [SMB3 Chain Chomp v1.2](https://www.smwcentral.net/?p=section&a=details&id=6675) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/815268895316901919/ChainChomp.zip) |
-| [Hammer Bro](https://www.smwcentral.net/?p=section&a=details&id=16730) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/815296716969345094/HammerBro.zip) |
-| N/A | N/A | N/A | N/A |
+| [Hammer Bro](https://www.smwcentral.net/?p=section&a=details&id=16730) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/815600512954400768/HammerBroEdit.zip) |
+| [Homing Thwomp Boss](https://cdn.discordapp.com/attachments/534509442969108491/815589430646538260/ThwompBoss.zip) | Sprite | No | [Link](https://cdn.discordapp.com/attachments/534509442969108491/815589430646538260/ThwompBoss.zip) |
+| [Sledge Bro](https://www.smwcentral.net/?p=section&a=details&id=16747 | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/815648322470543390/SledgeBro.zip) |
+| [Roto Disc V1.1](https://www.smwcentral.net/?p=section&a=details&id=20573) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/815710399055134730/RotoDisc.zip) |
+| [Beezo + Giant Beezo](https://www.smwcentral.net/?p=section&a=details&id=16798) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/816062968151539732/Beezo.zip) |
+| [Big Boo Boss](https://www.smwcentral.net/?p=section&a=details&id=3220) | Sprite | No | [Link](https://cdn.discordapp.com/attachments/534509442969108491/816112754368184320/BigBooBoss.zip) |
+| []() | N/A | N/A | [Link]() |
