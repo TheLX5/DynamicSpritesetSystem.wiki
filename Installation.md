@@ -69,3 +69,11 @@ Find `RENAME TO YOUR ROM NAME.m16` and rename it. Then place it alongside your R
 
 ### Step 7
 Enjoy!
+
+***
+
+## Extra steps
+The following steps aren't required to properly use DSS. They're just recommendations.
+
+### Step 8
+Patch to your ROM Ladida's [Fixed Color Data NMI Optimizer](https://www.smwcentral.net/?p=section&a=details&id=18596). It will lower a little bit the amount of stress during V-Blank which is already high due to DSS.
