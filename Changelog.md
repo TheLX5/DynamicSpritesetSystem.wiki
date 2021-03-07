@@ -11,8 +11,10 @@
 ***
 
 ## v1.00
+* Adjusted amount of tiles uploaded per frame (6 tiles/frame -> 5 tiles/frame)
 * Included bounce sprites support
-* Added a way to predict if the sprite GFX can be used instantly
+* Added a way to predict if the requested sprite GFX can be used instantly
+* Made possible to change the ExGFX page via UberASM
 * New batch of sprites that make use of DSS:
   * Creating/Eating block
   * Hammer bro. platform
