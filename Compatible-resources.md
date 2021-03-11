@@ -17,4 +17,5 @@ This page is going to be updated as soon I get compatible resources with the sys
 | [Big Boo Boss](https://www.smwcentral.net/?p=section&a=details&id=3220) | Sprite | No | [Link](https://cdn.discordapp.com/attachments/534509442969108491/816112754368184320/BigBooBoss.zip) |
 | [Panser](https://www.smwcentral.net/?p=section&a=details&id=17030) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/818280903863959552/Panser.zip) |
 | [Ceiling Thwimp](https://www.smwcentral.net/?p=section&a=details&id=20777) | Sprite | No | [Link](https://cdn.discordapp.com/attachments/534509442969108491/818987661623558154/CeilingThwimp.zip) |
+| [Bouncing Rex](https://www.smwcentral.net/?p=section&a=details&id=18928) | Sprite | No | [Link](https://cdn.discordapp.com/attachments/534509442969108491/819490665083174942/BouncingRex.zip) |
 | []() | N/A | N/A | [Link]() |
