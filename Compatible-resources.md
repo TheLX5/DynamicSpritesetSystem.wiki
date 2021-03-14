@@ -18,4 +18,8 @@ This page is going to be updated as soon I get compatible resources with the sys
 | [Panser](https://www.smwcentral.net/?p=section&a=details&id=17030) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/818280903863959552/Panser.zip) |
 | [Ceiling Thwimp](https://www.smwcentral.net/?p=section&a=details&id=20777) | Sprite | No | [Link](https://cdn.discordapp.com/attachments/534509442969108491/818987661623558154/CeilingThwimp.zip) |
 | [Bouncing Rex](https://www.smwcentral.net/?p=section&a=details&id=18928) | Sprite | No | [Link](https://cdn.discordapp.com/attachments/534509442969108491/819490665083174942/BouncingRex.zip) |
+| [Piranha Plants and Venus Fire Traps v1.1](https://www.smwcentral.net/?p=section&a=details&id=24223) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/820532506867531776/All_Plants_v1.1.zip) |
+| [Buster Beetle](https://www.smwcentral.net/?p=section&a=details&id=3292) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/820532522159964160/Buster_Beetle.zip) |
+| [Galoomba/Goombud v0.2](https://www.smwcentral.net/?p=section&a=details&id=21391) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/820532571359150081/goombud.zip) |
+| [Para-Beetle](https://www.smwcentral.net/?p=section&a=details&id=16211) | Sprite | Yes | [Link](https://cdn.discordapp.com/attachments/534509442969108491/820532681573793793/Para-Beetle.zip) |
 | []() | N/A | N/A | [Link]() |
