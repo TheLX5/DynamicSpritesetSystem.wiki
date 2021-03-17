@@ -1,4 +1,5 @@
 ## Contents
+* [v1.01](#v101)
 * [v1.00](#v100)
 * [v0.07](#v007)
 * [v0.06](#v006)
@@ -9,6 +10,13 @@
 * [v0.01](#v001)
 
 ***
+
+## v1.01
+* Made the predictor work after the first call/frame.
+* Fixed an issue with custom sprites calling the third shared GFX routine loading more graphics than they should.
+* Fixed an issue with the New Sprite Detector not detecting custom sprites.
+* Removed an extra ExGFX file that wasn't being used.
+* Added small Python scripts to merge/separate ExGFX files for easier editing.
 
 ## v1.00
 * Adjusted amount of tiles uploaded per frame (6 tiles/frame -> 5 tiles/frame)
