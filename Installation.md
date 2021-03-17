@@ -77,3 +77,6 @@ The following steps aren't required to properly use DSS. They're just recommenda
 
 ### Step 8
 Patch to your ROM Ladida's [Fixed Color Data NMI Optimizer](https://www.smwcentral.net/?p=section&a=details&id=18596). It will lower a little bit the amount of stress during V-Blank which is already high due to DSS.
+
+### Step 9
+[Remove L/R Scrolling](https://smwc.me/m/smw/rom/00CDF6/) of your ROM. Sometimes it can break loading some sprites' GFXs and such feature is heavily underutilized anyway.
