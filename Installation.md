@@ -15,7 +15,7 @@ Requirements:
 ## Installation process
 
 ### Step 1
-Insert the included GFX files into your ROM.
+Insert the included GFX files into your ROM. This includes the Graphics, ExGraphics and ExternalGraphics folders!
 
 ### Step 2
 Copy your the contents of the `pixi` folder to your own PIXI directory.
@@ -80,3 +80,7 @@ Patch to your ROM Ladida's [Fixed Color Data NMI Optimizer](https://www.smwcentr
 
 ### Step 9
 [Remove L/R Scrolling](https://smwc.me/m/smw/rom/00CDF6/) of your ROM. Sometimes it can break loading some sprites' GFXs and such feature is heavily underutilized anyway.
+
+### Step 10
+If you're having issues with the sprite displays:
+> Download the ExternalGraphics folder from the code repository and put it in the directory of your ROM. Make sure that the folder is named ExternalGraphics. In Lunar Magic, press the yellow mushroom with the red arrow pointing towards it to insert ExGraphics and reload them in the editor. Now the graphics for the sprites should display normally in the Lunar Magic editor. See the Lunar Magic help file "GFX File Information" for more help.
