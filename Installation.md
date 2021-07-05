@@ -82,5 +82,5 @@ Patch to your ROM Ladida's [Fixed Color Data NMI Optimizer](https://www.smwcentr
 [Remove L/R Scrolling](https://smwc.me/m/smw/rom/00CDF6/) of your ROM. Sometimes it can break loading some sprites' GFXs and such feature is heavily underutilized anyway.
 
 ### Step 10
-If you're having issues with the sprite displays:
+If you're having issues with the sprite displays in Lunar Magic:
 > Download the ExternalGraphics folder from the code repository and put it in the directory of your ROM. Make sure that the folder is named ExternalGraphics. In Lunar Magic, press the yellow mushroom with the red arrow pointing towards it to insert ExGraphics and reload them in the editor. Now the graphics for the sprites should display normally in the Lunar Magic editor. See the Lunar Magic help file "GFX File Information" for more help.
