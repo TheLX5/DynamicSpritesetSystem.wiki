@@ -1,4 +1,5 @@
 ## Contents
+* [v2.00](#v200)
 * [v1.01](#v101)
 * [v1.00](#v100)
 * [v0.07](#v007)
@@ -10,6 +11,16 @@
 * [v0.01](#v001)
 
 ***
+
+## v2.00
+* Increased the amount of ExGFX slots available from 255 to 510
+* Support for the following sprite types:
+  * Minor extended
+  * Smoke
+  * Score
+  * Spinning coin
+* Fixed generators not having a "game is frozen" check
+* Fixed "Layer 3 Smash" sprite text in Lunar Magic not being properly aligned
 
 ## v1.01
 * Made the predictor work after the first call/frame.
