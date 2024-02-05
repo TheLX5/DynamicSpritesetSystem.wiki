@@ -6,9 +6,9 @@
 
 Requirements:
 * A Super Mario World USA ROM patched with [Vitor Vilela's SA-1 Pack 1.40 or superior](https://github.com/VitorVilela7/SA1-Pack/releases/latest)
-* [Lunar Magic 3.20 or superior](https://fusoya.eludevisibility.org/lm/program.html)
-* [PIXI 1.31 or superior](https://www.smwcentral.net/?p=section&a=details&id=26026)
-* [UberASMTool 1.4 or superior](https://www.smwcentral.net/?p=section&a=details&id=19982)
+* [Lunar Magic 3.40 or superior](https://fusoya.eludevisibility.org/lm/program.html)
+* [PIXI 1.40 or superior](https://www.smwcentral.net/?p=section&a=details&id=32277)
+* [UberASMTool 2.0 or superior](https://github.com/Fernap/UberASMTool/releases/)
 
 *** 
 
@@ -55,11 +55,11 @@ E5	mode_7_fights.asm
 1F6	mode_7_fights.asm
 
 gamemode:
-04	prepare_title_screen.asm
-07	title_screen.asm
-11	load_level.asm
-13	fade_in_level.asm
-14	level.asm
+04	dss_prepare.asm
+07	dss_in_level.asm
+11	dss_prepare.asm
+13	dss_in_level.asm
+14	dss_in_level.asm
 ~~~
 
 If you're using other uberasm scripts, follow a guide somewhere else about how to use multiple uberasm scripts!
